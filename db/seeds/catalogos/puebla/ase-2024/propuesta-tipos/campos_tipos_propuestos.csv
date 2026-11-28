@@ -1,0 +1,951 @@
+codigo_anexo,hoja,orden,etiqueta,codigo_propuesto,tipo_dato_propuesto,longitud_max_propuesta,obligatorio_propuesto,dominio_codigo,dominio_valores,regla,confianza
+1.1,Anexo 1.1,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+1.1,Anexo 1.1,2,NOMBRE DEL DOCUMENTO,nombre_documento,TEXTO,200,1,,,nombre,ALTA
+1.2,A_1.2 Libros Cabildo,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+1.2,A_1.2 Libros Cabildo,2,FOLIO / DEL,folio,TEXTO,300,1,,,default,BAJA
+1.2,A_1.2 Libros Cabildo,3,FOLIO / AL,folio_2,TEXTO,300,1,,,default,BAJA
+1.2,A_1.2 Libros Cabildo,4,UBICACIÓN FÍSICA DE LA DOCUMENTACIÓN E INFORMACIÓN,ubicacion_fisica_documentacion_e_informacion,TEXTO,300,1,,,ubicacion,ALTA
+1.2,A_1.2 Libros Cabildo,5,NOMBRE DEL RESPONSABLE,nombre_responsable,TEXTO,200,1,,,nombre,ALTA
+1.2,A_1.2 Libros Cabildo,6,PUESTO/CARGO,puesto_cargo,TEXTO,300,1,,,default,BAJA
+1.2,A_1.2 Libros Cabildo,7,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+1.3,anexo 1.3,1,NÚMERO DE SESIÓN,numero_sesion,ENTERO,,1,,,conteo,ALTA
+1.3,anexo 1.3,2,TIPO DE SESIÓN,tipo_sesion,CATALOGO,,1,TIPO_SESION,ORDINARIA; EXTRAORDINARIA,columnas_marcar_x,ALTA
+1.3,anexo 1.3,3,ESTATUS,estatus,CATALOGO,,1,ESTATUS_ATENCION,ATENDIDO; EN PROCESO,columnas_marcar_x,ALTA
+1.3,anexo 1.3,4,NOMBRE DEL RESPONSABLE,nombre_responsable,TEXTO,200,1,,,nombre,ALTA
+2.1.1,Anexo 2.1 .1,1,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+2.1.1,Anexo 2.1 .1,2,NÚM. DE LEGAJOS,num_legajos,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,3,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,4,IMPORTE,importe_2,MONEDA,,1,,,monto,ALTA
+2.1.1,Anexo 2.1 .1,5,NÚM. DE LEGAJOS,num_legajos_2,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,6,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_2,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,7,IMPORTE,importe_3,MONEDA,,1,,,monto,ALTA
+2.1.1,Anexo 2.1 .1,8,NÚM. DE LEGAJOS,num_legajos_3,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,9,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_3,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,10,IMPORTE,importe_4,MONEDA,,1,,,monto,ALTA
+2.1.1,Anexo 2.1 .1,11,NÚM. DE LEGAJOS,num_legajos_4,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,12,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_4,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,13,IMPORTE,importe_5,MONEDA,,1,,,monto,ALTA
+2.1.1,Anexo 2.1 .1,14,NÚM. DE LEGAJOS,num_legajos_5,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,15,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_5,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,16,IMPORTE,importe_6,MONEDA,,1,,,monto,ALTA
+2.1.1,Anexo 2.1 .1,17,NÚM. DE LEGAJOS,num_legajos_6,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,18,NÚM. DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,num_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,19,IMPORTE,importe_7,MONEDA,,1,,,monto,ALTA
+2.1.1,Anexo 2.1 .1,20,NÚM. DE LEGAJOS,num_legajos_7,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,21,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_6,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,22,IMPORTE,importe_8,MONEDA,,1,,,monto,ALTA
+2.1.1,Anexo 2.1 .1,23,NÚM. DE LEGAJOS,num_legajos_8,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,24,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_7,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,25,IMPORTE,importe_9,MONEDA,,1,,,monto,ALTA
+2.1.1,Anexo 2.1 .1,26,NÚM. DE LEGAJOS,num_legajos_9,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,27,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_8,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,28,IMPORTE,importe_10,MONEDA,,1,,,monto,ALTA
+2.1.1,Anexo 2.1 .1,29,NÚM. DE LEGAJOS,num_legajos_10,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,30,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_9,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,31,IMPORTE,importe_11,MONEDA,,1,,,monto,ALTA
+2.1.1,Anexo 2.1 .1,32,NÚM. DE LEGAJOS,num_legajos_11,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,33,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_10,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,34,IMPORTE,importe_12,MONEDA,,1,,,monto,ALTA
+2.1.1,Anexo 2.1 .1,35,NÚM. DE LEGAJOS,num_legajos_12,ENTERO,,1,,,conteo,ALTA
+2.1.1,Anexo 2.1 .1,36,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_11,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,1,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+2.1.2,Anexo 2.1 .2,2,NÚM. DE LEGAJOS,num_legajos,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,3,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,4,IMPORTE,importe_2,MONEDA,,1,,,monto,ALTA
+2.1.2,Anexo 2.1 .2,5,NÚM. DE LEGAJOS,num_legajos_2,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,6,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_2,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,7,IMPORTE,importe_3,MONEDA,,1,,,monto,ALTA
+2.1.2,Anexo 2.1 .2,8,NÚM. DE LEGAJOS,num_legajos_3,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,9,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_3,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,10,IMPORTE,importe_4,MONEDA,,1,,,monto,ALTA
+2.1.2,Anexo 2.1 .2,11,NÚM. DE LEGAJOS,num_legajos_4,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,12,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_4,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,13,IMPORTE,importe_5,MONEDA,,1,,,monto,ALTA
+2.1.2,Anexo 2.1 .2,14,NÚM. DE LEGAJOS,num_legajos_5,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,15,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_5,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,16,IMPORTE,importe_6,MONEDA,,1,,,monto,ALTA
+2.1.2,Anexo 2.1 .2,17,NÚM. DE LEGAJOS,num_legajos_6,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,18,NÚM. DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,num_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,19,IMPORTE,importe_7,MONEDA,,1,,,monto,ALTA
+2.1.2,Anexo 2.1 .2,20,NÚM. DE LEGAJOS,num_legajos_7,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,21,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_6,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,22,IMPORTE,importe_8,MONEDA,,1,,,monto,ALTA
+2.1.2,Anexo 2.1 .2,23,NÚM. DE LEGAJOS,num_legajos_8,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,24,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_7,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,25,IMPORTE,importe_9,MONEDA,,1,,,monto,ALTA
+2.1.2,Anexo 2.1 .2,26,NÚM. DE LEGAJOS,num_legajos_9,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,27,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_8,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,28,IMPORTE,importe_10,MONEDA,,1,,,monto,ALTA
+2.1.2,Anexo 2.1 .2,29,NÚM. DE LEGAJOS,num_legajos_10,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,30,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_9,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,31,IMPORTE,importe_11,MONEDA,,1,,,monto,ALTA
+2.1.2,Anexo 2.1 .2,32,NÚM. DE LEGAJOS,num_legajos_11,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,33,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_10,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,34,IMPORTE,importe_12,MONEDA,,1,,,monto,ALTA
+2.1.2,Anexo 2.1 .2,35,NÚM. DE LEGAJOS,num_legajos_12,ENTERO,,1,,,conteo,ALTA
+2.1.2,Anexo 2.1 .2,36,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_11,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,1,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+2.1.3,Anexo 2.1 .3,2,NÚM. DE LEGAJOS,num_legajos,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,3,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,4,IMPORTE,importe_2,MONEDA,,1,,,monto,ALTA
+2.1.3,Anexo 2.1 .3,5,NÚM. DE LEGAJOS,num_legajos_2,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,6,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_2,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,7,IMPORTE,importe_3,MONEDA,,1,,,monto,ALTA
+2.1.3,Anexo 2.1 .3,8,NÚM. DE LEGAJOS,num_legajos_3,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,9,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_3,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,10,IMPORTE,importe_4,MONEDA,,1,,,monto,ALTA
+2.1.3,Anexo 2.1 .3,11,NÚM. DE LEGAJOS,num_legajos_4,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,12,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_4,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,13,IMPORTE,importe_5,MONEDA,,1,,,monto,ALTA
+2.1.3,Anexo 2.1 .3,14,NÚM. DE LEGAJOS,num_legajos_5,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,15,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_5,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,16,IMPORTE,importe_6,MONEDA,,1,,,monto,ALTA
+2.1.3,Anexo 2.1 .3,17,NÚM. DE LEGAJOS,num_legajos_6,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,18,NÚM. DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,num_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,19,IMPORTE,importe_7,MONEDA,,1,,,monto,ALTA
+2.1.3,Anexo 2.1 .3,20,NÚM. DE LEGAJOS,num_legajos_7,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,21,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_6,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,22,IMPORTE,importe_8,MONEDA,,1,,,monto,ALTA
+2.1.3,Anexo 2.1 .3,23,NÚM. DE LEGAJOS,num_legajos_8,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,24,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_7,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,25,IMPORTE,importe_9,MONEDA,,1,,,monto,ALTA
+2.1.3,Anexo 2.1 .3,26,NÚM. DE LEGAJOS,num_legajos_9,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,27,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_8,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,28,IMPORTE,importe_10,MONEDA,,1,,,monto,ALTA
+2.1.3,Anexo 2.1 .3,29,NÚM. DE LEGAJOS,num_legajos_10,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,30,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_9,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,31,IMPORTE,importe_11,MONEDA,,1,,,monto,ALTA
+2.1.3,Anexo 2.1 .3,32,NÚM. DE LEGAJOS,num_legajos_11,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,33,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_10,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,34,IMPORTE,importe_12,MONEDA,,1,,,monto,ALTA
+2.1.3,Anexo 2.1 .3,35,NÚM. DE LEGAJOS,num_legajos_12,ENTERO,,1,,,conteo,ALTA
+2.1.3,Anexo 2.1 .3,36,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_11,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,1,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+2.1.4,Anexo 2.1 .4,2,NÚM. DE LEGAJOS,num_legajos,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,3,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,4,IMPORTE,importe_2,MONEDA,,1,,,monto,ALTA
+2.1.4,Anexo 2.1 .4,5,NÚM. DE LEGAJOS,num_legajos_2,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,6,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_2,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,7,IMPORTE,importe_3,MONEDA,,1,,,monto,ALTA
+2.1.4,Anexo 2.1 .4,8,NÚM. DE LEGAJOS,num_legajos_3,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,9,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_3,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,10,IMPORTE,importe_4,MONEDA,,1,,,monto,ALTA
+2.1.4,Anexo 2.1 .4,11,NÚM. DE LEGAJOS,num_legajos_4,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,12,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_4,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,13,IMPORTE,importe_5,MONEDA,,1,,,monto,ALTA
+2.1.4,Anexo 2.1 .4,14,NÚM. DE LEGAJOS,num_legajos_5,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,15,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_5,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,16,IMPORTE,importe_6,MONEDA,,1,,,monto,ALTA
+2.1.4,Anexo 2.1 .4,17,NÚM. DE LEGAJOS,num_legajos_6,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,18,NÚM. DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,num_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,19,IMPORTE,importe_7,MONEDA,,1,,,monto,ALTA
+2.1.4,Anexo 2.1 .4,20,NÚM. DE LEGAJOS,num_legajos_7,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,21,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_6,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,22,IMPORTE,importe_8,MONEDA,,1,,,monto,ALTA
+2.1.4,Anexo 2.1 .4,23,NÚM. DE LEGAJOS,num_legajos_8,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,24,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_7,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,25,IMPORTE,importe_9,MONEDA,,1,,,monto,ALTA
+2.1.4,Anexo 2.1 .4,26,NÚM. DE LEGAJOS,num_legajos_9,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,27,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_8,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,28,IMPORTE,importe_10,MONEDA,,1,,,monto,ALTA
+2.1.4,Anexo 2.1 .4,29,NÚM. DE LEGAJOS,num_legajos_10,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,30,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_9,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,31,IMPORTE,importe_11,MONEDA,,1,,,monto,ALTA
+2.1.4,Anexo 2.1 .4,32,NÚM. DE LEGAJOS,num_legajos_11,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,33,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_10,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,34,IMPORTE,importe_12,MONEDA,,1,,,monto,ALTA
+2.1.4,Anexo 2.1 .4,35,NÚM. DE LEGAJOS,num_legajos_12,ENTERO,,1,,,conteo,ALTA
+2.1.4,Anexo 2.1 .4,36,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_11,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,1,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+2.1.5,Anexo 2.1 .5,2,NÚM. DE LEGAJOS,num_legajos,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,3,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,4,IMPORTE,importe_2,MONEDA,,1,,,monto,ALTA
+2.1.5,Anexo 2.1 .5,5,NÚM. DE LEGAJOS,num_legajos_2,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,6,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_2,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,7,IMPORTE,importe_3,MONEDA,,1,,,monto,ALTA
+2.1.5,Anexo 2.1 .5,8,NÚM. DE LEGAJOS,num_legajos_3,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,9,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_3,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,10,IMPORTE,importe_4,MONEDA,,1,,,monto,ALTA
+2.1.5,Anexo 2.1 .5,11,NÚM. DE LEGAJOS,num_legajos_4,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,12,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_4,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,13,IMPORTE,importe_5,MONEDA,,1,,,monto,ALTA
+2.1.5,Anexo 2.1 .5,14,NÚM. DE LEGAJOS,num_legajos_5,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,15,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_5,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,16,IMPORTE,importe_6,MONEDA,,1,,,monto,ALTA
+2.1.5,Anexo 2.1 .5,17,NÚM. DE LEGAJOS,num_legajos_6,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,18,NÚM. DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,num_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,19,IMPORTE,importe_7,MONEDA,,1,,,monto,ALTA
+2.1.5,Anexo 2.1 .5,20,NÚM. DE LEGAJOS,num_legajos_7,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,21,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_6,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,22,IMPORTE,importe_8,MONEDA,,1,,,monto,ALTA
+2.1.5,Anexo 2.1 .5,23,NÚM. DE LEGAJOS,num_legajos_8,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,24,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_7,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,25,IMPORTE,importe_9,MONEDA,,1,,,monto,ALTA
+2.1.5,Anexo 2.1 .5,26,NÚM. DE LEGAJOS,num_legajos_9,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,27,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_8,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,28,IMPORTE,importe_10,MONEDA,,1,,,monto,ALTA
+2.1.5,Anexo 2.1 .5,29,NÚM. DE LEGAJOS,num_legajos_10,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,30,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_9,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,31,IMPORTE,importe_11,MONEDA,,1,,,monto,ALTA
+2.1.5,Anexo 2.1 .5,32,NÚM. DE LEGAJOS,num_legajos_11,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,33,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_10,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,34,IMPORTE,importe_12,MONEDA,,1,,,monto,ALTA
+2.1.5,Anexo 2.1 .5,35,NÚM. DE LEGAJOS,num_legajos_12,ENTERO,,1,,,conteo,ALTA
+2.1.5,Anexo 2.1 .5,36,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital_11,ENTERO,,1,,,conteo,ALTA
+2.2,Anexo 2.2,1,1. INFORMACIÓN DE SOFTWARE DEL SISTEMA CONTABLE / 2. INFORMACIÓN DE EQUIPO DE CÓMPUTO DONDE SE UBICA:,1_informacion_software_sistema_contable_2_informacion_equipo,TEXTO,300,1,,,default,BAJA
+2.2,Anexo 2.2,2,SÍ / SI,si_si,TEXTO,300,1,,,default,BAJA
+2.2,Anexo 2.2,3,NO,no,ENTERO,,1,,,consecutivo,BAJA
+2.3,Anexo 2.3,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+2.3,Anexo 2.3,2,NÚMERO DE INVENTARIO,numero_inventario,TEXTO,60,1,,,identificador,MEDIA
+2.3,Anexo 2.3,3,DESCRIPCIÓN,descripcion,TEXTO,1000,1,,,texto_largo,ALTA
+2.3,Anexo 2.3,4,NOMBRE DEL ARCHIVO,nombre_archivo,TEXTO,200,1,,,nombre,ALTA
+2.3,Anexo 2.3,5,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+2.3,Anexo 2.3,6,TIPO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,tipo_dispositivos_almacenamiento_digital,TEXTO,300,1,,,default,BAJA
+2.3,Anexo 2.3,7,UBICACIÓN FÍSICA DE LA DOCUMENTACIÓN E INFORMACIÓN,ubicacion_fisica_documentacion_e_informacion,TEXTO,300,1,,,ubicacion,ALTA
+2.3,Anexo 2.3,8,NOMBRE DEL RESPONSABLE,nombre_responsable,TEXTO,200,1,,,nombre,ALTA
+2.3,Anexo 2.3,9,PUESTO/CARGO,puesto_cargo,TEXTO,300,1,,,default,BAJA
+3.1,Anexo 3.1,1,FOLIO RECIBO ASE PUEBLA,folio_recibo_ase_puebla,TEXTO,60,1,,,identificador,MEDIA
+3.1,Anexo 3.1,2,FOLIO RECIBO ASE PUEBLA,folio_recibo_ase_puebla_2,TEXTO,60,1,,,identificador,MEDIA
+3.1,Anexo 3.1,3,FOLIO RECIBO ASE PUEBLA,folio_recibo_ase_puebla_3,TEXTO,60,1,,,identificador,MEDIA
+3.2,Anexo 3.2,1,INICIATIVA DE INGRESOS,iniciativa_ingresos,TEXTO,300,1,,,default,BAJA
+3.2,Anexo 3.2,2,FOLIO O RECIBO ASE,folio_recibo_ase,TEXTO,60,1,,,identificador,MEDIA
+3.2,Anexo 3.2,3,DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,dispositivos_almacenamiento_digital,TEXTO,300,1,,,default,BAJA
+3.2,Anexo 3.2,4,FOLIO O RECIBO ASE,folio_recibo_ase_2,TEXTO,60,1,,,identificador,MEDIA
+3.2,Anexo 3.2,5,DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,dispositivos_almacenamiento_digital_2,TEXTO,300,1,,,default,BAJA
+3.2,Anexo 3.2,6,FOLIO O RECIBO ASE,folio_recibo_ase_3,TEXTO,60,1,,,identificador,MEDIA
+3.2,Anexo 3.2,7,DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,dispositivos_almacenamiento_digital_3,TEXTO,300,1,,,default,BAJA
+3.2,Anexo 3.2,8,FOLIO O RECIBO ASE,folio_recibo_ase_4,TEXTO,60,1,,,identificador,MEDIA
+3.2,Anexo 3.2,9,DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,dispositivos_almacenamiento_digital_4,TEXTO,300,1,,,default,BAJA
+3.3a,Anexo 3.3a,1,CONCEPTO / BILLETES,concepto_billetes,TEXTO,300,1,,,default,BAJA
+3.3a,Anexo 3.3a,2,DENOMINACIÓN / 1000,denominacion_1000,TEXTO,300,1,,,default,BAJA
+3.3a,Anexo 3.3a,3,IMPORTE CON LETRA,importe_letra,TEXTO,300,1,,,importe_con_letra,ALTA
+3.3a,Anexo 3.3a,4,CANTIDAD,cantidad,ENTERO,,1,,,conteo,ALTA
+3.3b,3.3b,1,DOCUMENTO,documento,TEXTO,300,1,,,default,BAJA
+3.3b,3.3b,2,FOLIO CFDI,folio_cfdi,TEXTO,60,1,,,identificador,MEDIA
+3.3b,3.3b,3,CÓDIGO DEL C.O.G. (HASTA PARTIDA ESPECÍFICA),codigo_c_g,TEXTO,60,1,,,identificador,MEDIA
+3.3b,3.3b,4,TIPO DE GASTO,tipo_gasto,TEXTO,300,1,,,default,BAJA
+3.3b,3.3b,5,UBICACIÓN FISICA COMPROBATORIADE LA INFORMACIÓN,ubicacion_fisica_comprobatoriade_informacion,TEXTO,300,1,,,ubicacion,ALTA
+3.3b,3.3b,6,EXPEDIDO POR :,expedido,TEXTO,300,1,,,default,BAJA
+3.3b,3.3b,7,CONCEPTO,concepto,TEXTO,1000,1,,,texto_largo,ALTA
+3.3b,3.3b,8,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+3.4,Anexo 3.4,1,BANCO:,banco,TEXTO,200,1,,,nombre,ALTA
+3.4,Anexo 3.4,2,NÚMERO DE CUENTA:,numero_cuenta,TEXTO,60,1,,,identificador,MEDIA
+3.5,Anexo 3.5,1,NÚMERO DE CUENTA BANCARIA,numero_cuenta_bancaria,TEXTO,60,1,,,identificador,MEDIA
+3.5,Anexo 3.5,2,CÓDIGO CONFORME AL LISTADO DE CUENTAS (HASTA 5o. NIVEL),codigo_conforme_listado_cuentas,TEXTO,60,1,,,identificador,MEDIA
+3.5,Anexo 3.5,3,PÓLIZA DE REGISTRO DEL DOCUMENTO EXPEDIDO,poliza_registro_documento_expedido,TEXTO,60,1,,,identificador,MEDIA
+3.5,Anexo 3.5,4,CONCEPTO DETALLADO DEL PAGO,concepto_detallado_pago,TEXTO,1000,1,,,texto_largo,ALTA
+3.5,Anexo 3.5,5,NOMBRE DE LA INSTITUCIÓN BANCARIA,nombre_institucion_bancaria,TEXTO,200,1,,,nombre,ALTA
+3.5,Anexo 3.5,6,FUENTE DE FINANCIAMIENTO,fuente_financiamiento,TEXTO,300,1,,,default,BAJA
+3.5,Anexo 3.5,7,CLASIFICADOR POR OBJETO DEL GASTO (HASTA PARTIDA ESPECÍFICA) QUE DIO ORIGEN A LA EXPEDICIÓN DEL DOCUMENTO,clasificador_objeto_gasto_dio_origen_expedicion_documento,TEXTO,60,1,,,identificador,MEDIA
+3.5,Anexo 3.5,8,NÚMERO DEL ÚLTIMO CHEQUE EXPEDIDO,numero_ultimo_cheque_expedido,TEXTO,60,1,,,identificador,MEDIA
+3.5,Anexo 3.5,9,ESTATUS DEL DOCUMENTO EN TRÁNSITO O PAGADO,estatus_documento_transito_pagado,TEXTO,100,1,,,estatus,MEDIA
+3.5,Anexo 3.5,10,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+3.5,Anexo 3.5,11,NOMBRE DE LA PERSONA BENEFICIARIA,nombre_persona_beneficiaria,TEXTO,200,1,,,nombre,ALTA
+3.6,Anexo 3.6,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+3.6,Anexo 3.6,2,NÚMERO DE CHEQUE EXPEDIDO,numero_cheque_expedido,TEXTO,60,1,,,identificador,MEDIA
+3.6,Anexo 3.6,3,NÚMERO DE CUENTA BANCARIA,numero_cuenta_bancaria,TEXTO,60,1,,,identificador,MEDIA
+3.6,Anexo 3.6,4,CÓDIGO CONFORME AL LISTADO DE CUENTAS (HASTA 5o. NIVEL),codigo_conforme_listado_cuentas,TEXTO,60,1,,,identificador,MEDIA
+3.6,Anexo 3.6,5,PÓLIZA DE REGISTRO DEL DOCUMENTO EXPEDIDO,poliza_registro_documento_expedido,TEXTO,60,1,,,identificador,MEDIA
+3.6,Anexo 3.6,6,CONCEPTO DETALLADO DEL PAGO,concepto_detallado_pago,TEXTO,1000,1,,,texto_largo,ALTA
+3.6,Anexo 3.6,7,NOMBRE DE LA INSTITUCIÓN BANCARIA,nombre_institucion_bancaria,TEXTO,200,1,,,nombre,ALTA
+3.6,Anexo 3.6,8,FUENTE DE FINANCIAMIENTO,fuente_financiamiento,TEXTO,300,1,,,default,BAJA
+3.6,Anexo 3.6,9,CLASIFICADOR POR OBJETO DEL GASTO (HASTA PARTIDA ESPECÍFICA) QUE DIO ORIGEN A LA EXPEDICIÓN DEL DOCUMENTO,clasificador_objeto_gasto_dio_origen_expedicion_documento,TEXTO,60,1,,,identificador,MEDIA
+3.6,Anexo 3.6,10,CONCEPTO DETALLADO DE PAGO,concepto_detallado_pago_2,TEXTO,1000,1,,,texto_largo,ALTA
+3.6,Anexo 3.6,11,NOMBRE DE LA PERSONA BENEFICIARIA,nombre_persona_beneficiaria,TEXTO,200,1,,,nombre,ALTA
+3.6,Anexo 3.6,12,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+3.6,Anexo 3.6,13,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+3.7,Anexo 3.7,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+3.7,Anexo 3.7,2,NÚMERO DE CUENTA BANCARIA,numero_cuenta_bancaria,TEXTO,60,1,,,identificador,MEDIA
+3.7,Anexo 3.7,3,NOMBRE DE LA INSTITUCIÓN BANCARIA,nombre_institucion_bancaria,TEXTO,200,1,,,nombre,ALTA
+3.7,Anexo 3.7,4,FUENTE DE FINANCIAMIENTO,fuente_financiamiento,TEXTO,300,1,,,default,BAJA
+3.7,Anexo 3.7,5,LISTA DE CUENTAS (HASTA 5o. NIVEL),lista_cuentas,TEXTO,60,1,,,identificador,MEDIA
+3.7,Anexo 3.7,6,NOMBRE DE LA PERSONA QUE CANCELA LA CUENTA,nombre_persona_cancela_cuenta,TEXTO,60,1,,,identificador,MEDIA
+3.7,Anexo 3.7,7,FOLIO O IDENTIFICADOR DE CANCELACIÓN,folio_identificador_cancelacion,TEXTO,60,1,,,identificador,MEDIA
+3.7,Anexo 3.7,8,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+3.8.1,Anexo 3.8.1,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+3.8.1,Anexo 3.8.1,2,LISTADO DE CUENTAS (HASTA 5o. NIVEL),listado_cuentas,TEXTO,60,1,,,identificador,MEDIA
+3.8.1,Anexo 3.8.1,3,CLASIFICADOR POR RUBRO DE INGRESOS (HASTA 4o. NIVEL CONCEPTO) QUE LE DIO ORIGEN,clasificador_rubro_ingresos_le_dio_origen,TEXTO,60,1,,,identificador,MEDIA
+3.8.1,Anexo 3.8.1,4,FOLIO DEL COMPROBANTE FISCAL DIGITAL POR INTERNET (CFDI),folio_comprobante_fiscal_digital_internet,TEXTO,60,1,,,identificador,MEDIA
+3.8.1,Anexo 3.8.1,5,ESTATUS DE ADEUDO,estatus_adeudo,TEXTO,100,1,,,estatus,MEDIA
+3.8.1,Anexo 3.8.1,6,A 60 DÍAS,60_dias,MONEDA,,1,,,antiguedad_monto,MEDIA
+3.8.1,Anexo 3.8.1,7,A 90 DÍAS,90_dias,MONEDA,,1,,,antiguedad_monto,MEDIA
+3.8.1,Anexo 3.8.1,8,A 180 DÍAS,180_dias,MONEDA,,1,,,antiguedad_monto,MEDIA
+3.8.1,Anexo 3.8.1,9,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+3.8.2,Anexo 3.8.2,1,PÓLIZA DE REGISTRO CONTABLE,poliza_registro_contable,TEXTO,60,1,,,identificador,MEDIA
+3.8.2,Anexo 3.8.2,2,LISTADO DE CUENTAS (HASTA 5o. NIVEL),listado_cuentas,TEXTO,60,1,,,identificador,MEDIA
+3.8.2,Anexo 3.8.2,3,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+3.9,Anexo 3.9,1,LISTADO DE CUENTAS (HASTA 5o. NIVEL),listado_cuentas,TEXTO,60,1,,,identificador,MEDIA
+3.9,Anexo 3.9,2,CLASIFICADOR POR OBJETO DEL GASTO (HASTA PARTIDA ESPECÍFICA) QUE LE DIO ORIGEN,clasificador_objeto_gasto_le_dio_origen,TEXTO,60,1,,,identificador,MEDIA
+3.9,Anexo 3.9,3,FUENTE DE FINANCIAMIENTO,fuente_financiamiento,TEXTO,300,1,,,default,BAJA
+3.9,Anexo 3.9,4,FOLIO DEL COMPROBANTE FISCAL DIGITAL POR INTERNET (CFDI),folio_comprobante_fiscal_digital_internet,TEXTO,60,1,,,identificador,MEDIA
+3.9,Anexo 3.9,5,NOMBRE DEL CONTRATISTA,nombre_contratista,TEXTO,200,1,,,nombre,ALTA
+3.9,Anexo 3.9,6,NÚMERO DE PÓLIZA DE REGISTRO CONTABLE,numero_poliza_registro_contable,TEXTO,60,1,,,identificador,MEDIA
+3.9,Anexo 3.9,7,NÚMERO DE CUENTA BANCARIA PARA EL PAGO DEL PASIVO,numero_cuenta_bancaria_pago_pasivo,TEXTO,60,1,,,identificador,MEDIA
+3.9,Anexo 3.9,8,A 60 DÍAS,60_dias,MONEDA,,1,,,antiguedad_monto,MEDIA
+3.9,Anexo 3.9,9,A 90 DÍAS,90_dias,MONEDA,,1,,,antiguedad_monto,MEDIA
+3.9,Anexo 3.9,10,A 180 DÍAS,180_dias,MONEDA,,1,,,antiguedad_monto,MEDIA
+3.9,Anexo 3.9,11,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+3.10,Anexo 3.10,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+3.10,Anexo 3.10,2,LISTADO DE CUENTAS (HASTA 5o. NIVEL),listado_cuentas,TEXTO,60,1,,,identificador,MEDIA
+3.10,Anexo 3.10,3,CLASIFICADOR POR OBJETO DEL GASTO DEL BIEN O SERVICIO A RECIBIR (HASTA PARTIDA ESPECÍFICA) QUE LE DIO ORIGEN,clasificador_objeto_gasto_bien_servicio_recibir_le_dio_orige,TEXTO,60,1,,,identificador,MEDIA
+3.10,Anexo 3.10,4,FOLIO DEL COMPROBANTE FISCAL DIGITAL POR INTERNET (CFDI),folio_comprobante_fiscal_digital_internet,TEXTO,60,1,,,identificador,MEDIA
+3.10,Anexo 3.10,5,NÚMERO DE CONTRATO,numero_contrato,TEXTO,60,1,,,identificador,MEDIA
+3.10,Anexo 3.10,6,CONCEPTO DEL BIEN O SERVICIO A RECIBIR,concepto_bien_servicio_recibir,TEXTO,1000,1,,,texto_largo,ALTA
+3.10,Anexo 3.10,7,NOMBRE DE LA PERSONA DEUDORA DE BIENES O SERVICIOS A ENTREGAR,nombre_persona_deudora_bienes_servicios_entregar,TEXTO,200,1,,,nombre,ALTA
+3.10,Anexo 3.10,8,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+3.11a,Anexo 3.11 (a),1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+3.11a,Anexo 3.11 (a),2,NOMBRE DEL PROVEEDOR O NOMBRE COMERCIAL,nombre_proveedor_nombre_comercial,TEXTO,200,1,,,nombre,ALTA
+3.11a,Anexo 3.11 (a),3,PERSONA,persona,CATALOGO,,1,TIPO_PERSONA,FISICA; MORAL,columnas_marcar_x,ALTA
+3.11a,Anexo 3.11 (a),4,NOMBRE DE LA PERSONA O REPRESENTANTE LEGAL,nombre_persona_representante_legal,TEXTO,200,1,,,nombre,ALTA
+3.11a,Anexo 3.11 (a),5,OBJETO SOCIAL O ESPECIALIDAD,objeto_social_especialidad,TEXTO,1000,1,,,texto_largo,ALTA
+3.11a,Anexo 3.11 (a),6,"NÚMERO DE ESCRITURA PÚBLICA CONSTITUTIVA, DE SUS REFORMAS, Y DATOS DE INSCRIPCIÓN EN REGISTRO PÚBLICO",numero_escritura_publica_constitutiva_sus_reformas_datos_ins,TEXTO,60,1,,,identificador,MEDIA
+3.11a,Anexo 3.11 (a),7,UBICACIÓN FÍSICA DE LA INFORMACIÓN Y DOCUMENTACIÓN SOPORTE,ubicacion_fisica_informacion_documentacion_soporte,TEXTO,300,1,,,ubicacion,ALTA
+3.11a,Anexo 3.11 (a),8,NÚMERO TOTAL DE CONTRATOS ASIGNADOS A ESTE PROVEEDOR (2021-2024),numero_total_contratos_asignados_este_proveedor,ENTERO,,1,,,conteo,ALTA
+3.11a,Anexo 3.11 (a),9,CONCEPTO GENERAL DE LOS CONTRATOS ASIGNADOS,concepto_general_contratos_asignados,TEXTO,1000,1,,,texto_largo,ALTA
+3.11b,Anexo 3.11 (b),1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+3.11b,Anexo 3.11 (b),2,NOMBRE DE CONTRATISTA,nombre_contratista,TEXTO,200,1,,,nombre,ALTA
+3.11b,Anexo 3.11 (b),3,PERSONA,persona,CATALOGO,,1,TIPO_PERSONA,FISICA; MORAL,columnas_marcar_x,ALTA
+3.11b,Anexo 3.11 (b),4,NOMBRE DE LA PERSONA O REPRESENTANTE LEGAL,nombre_persona_representante_legal,TEXTO,200,1,,,nombre,ALTA
+3.11b,Anexo 3.11 (b),5,OBJETO SOCIAL O ESPECIALIDAD,objeto_social_especialidad,TEXTO,1000,1,,,texto_largo,ALTA
+3.11b,Anexo 3.11 (b),6,"NÚMERO DE ESCRITURA PÚBLICA CONSTITUTIVA, DE SUS REFORMAS, Y DATOS DE INSCRIPCIÓN EN REGISTRO PÚBLICO",numero_escritura_publica_constitutiva_sus_reformas_datos_ins,TEXTO,60,1,,,identificador,MEDIA
+3.11b,Anexo 3.11 (b),7,UBICACIÓN FÍSICA DE LA INFORMACIÓN Y DOCUMENTACIÓN SOPORTE,ubicacion_fisica_informacion_documentacion_soporte,TEXTO,300,1,,,ubicacion,ALTA
+3.11b,Anexo 3.11 (b),8,NÚMERO TOTAL DE CONTRATOS ASIGNADOS A ESTE PROVEEDOR (2021-2024),numero_total_contratos_asignados_este_proveedor,ENTERO,,1,,,conteo,ALTA
+3.11b,Anexo 3.11 (b),9,CONCEPTO GENERAL DE LOS CONTRATOS ASIGNADOS,concepto_general_contratos_asignados,TEXTO,1000,1,,,texto_largo,ALTA
+3.12,anexo_3.12 PAGOS PENDIENTES,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+3.12,anexo_3.12 PAGOS PENDIENTES,2,CÓDIGO PRESUPUESTAL (APERTURA PROGRAMÁTICA),codigo_presupuestal,MONEDA,,1,,,monto,ALTA
+3.12,anexo_3.12 PAGOS PENDIENTES,3,NOMBRE DE LA PERSONA ACREEDORA,nombre_persona_acreedora,TEXTO,200,1,,,nombre,ALTA
+3.12,anexo_3.12 PAGOS PENDIENTES,4,OBJETIVO DEL PAGO,objetivo_pago,TEXTO,300,1,,,default,BAJA
+3.12,anexo_3.12 PAGOS PENDIENTES,5,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+3.12,anexo_3.12 PAGOS PENDIENTES,6,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+4.1,Anexo 4.1,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+4.1,Anexo 4.1,2,OBLIGACIÓN FINANCIERA,obligacion_financiera,TEXTO,300,1,,,default,BAJA
+4.1,Anexo 4.1,3,DATOS GENERALES DEL CRÉDITO / FECHA DE CONTRATACIÓN,datos_generales_credito_fecha_contratacion,FECHA,,1,,,fecha,ALTA
+4.1,Anexo 4.1,4,DATOS GENERALES DEL CRÉDITO / INSTITUCIÓN QUE OTORGÓ EL CRÉDITO,datos_generales_credito_institucion_otorgo_credito,TEXTO,200,1,,,nombre,ALTA
+4.1,Anexo 4.1,5,DATOS GENERALES DEL CRÉDITO / GARANTÍA OTORGADA POR EL MUNICIPIO,datos_generales_credito_garantia_otorgada_municipio,TEXTO,300,1,,,default,BAJA
+4.1,Anexo 4.1,6,DATOS GENERALES DEL CRÉDITO / TASA DE INTERÉS,datos_generales_credito_tasa_interes,TEXTO,300,1,,,default,BAJA
+4.1,Anexo 4.1,7,DATOS GENERALES DEL CRÉDITO / DESTINO DEL CRÉDITO,datos_generales_credito_destino_credito,TEXTO,300,1,,,default,BAJA
+4.1,Anexo 4.1,8,INSCRIPCIÓN EN EL REGISTRO DE OBLIGACIONES Y EMPRÉSTITOS DE LAS ENTIDADES FEDERATIVAS Y MUNICIPIOS (SHCP) / FECHA,inscripcion_registro_obligaciones_emprestitos_entidades_fede,FECHA,,1,,,fecha,ALTA
+4.1,Anexo 4.1,9,INSCRIPCIÓN EN EL REGISTRO DE OBLIGACIONES Y EMPRÉSTITOS DE LAS ENTIDADES FEDERATIVAS Y MUNICIPIOS (SHCP) / NÚMERO,inscripcion_registro_obligaciones_emprestitos_entidades__2,ENTERO,,1,,,consecutivo,BAJA
+4.1,Anexo 4.1,10,INSCRIPCIÓN EN EL REGISTRO ESTATAL DE DEUDA PÚBLICA / FECHA,inscripcion_registro_estatal_deuda_publica_fecha,FECHA,,1,,,fecha,ALTA
+4.1,Anexo 4.1,11,INSCRIPCIÓN EN EL REGISTRO ESTATAL DE DEUDA PÚBLICA / NÚMERO,inscripcion_registro_estatal_deuda_publica_numero,ENTERO,,1,,,consecutivo,BAJA
+4.1,Anexo 4.1,12,NÚMERO DE CUENTA BANCARIA PARA EL PAGO DEL PASIVO,numero_cuenta_bancaria_pago_pasivo,TEXTO,60,1,,,identificador,MEDIA
+4.1,Anexo 4.1,13,IDENTIFICACIÓN DEL REGISTRO CONTABLE,identificacion_registro_contable,TEXTO,60,1,,,identificador,MEDIA
+4.1,Anexo 4.1,14,UBICACIÓN FISICA DEL EXPEDIENTE O DOCUMENTOS,ubicacion_fisica_expediente_documentos,TEXTO,60,1,,,identificador,MEDIA
+4.1,Anexo 4.1,15,CONTRATACIÓN (A),contratacion,TEXTO,300,1,,,default,BAJA
+4.1,Anexo 4.1,16,AMORTIZACIÓN (B),amortizacion,TEXTO,300,1,,,default,BAJA
+4.1,Anexo 4.1,17,ENDEUDAMIENTO NETO (A-B),endeudamiento_neto,TEXTO,300,1,,,default,BAJA
+5.1,Anexo 5.1,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+5.1,Anexo 5.1,2,NÚMERO DE LA OBRA,numero_obra,TEXTO,60,1,,,identificador,MEDIA
+5.1,Anexo 5.1,3,NOMBRE,nombre,TEXTO,200,1,,,nombre,ALTA
+5.1,Anexo 5.1,4,LOCALIDAD,localidad,TEXTO,300,1,,,ubicacion,ALTA
+5.1,Anexo 5.1,5,FUENTE DE FINANCIAMIENTO,fuente_financiamiento,TEXTO,300,1,,,default,BAJA
+5.1,Anexo 5.1,6,MODALIDAD DE CONTRATACIÓN,modalidad_contratacion,TEXTO,300,1,,,default,BAJA
+5.1,Anexo 5.1,7,MODALIDAD DE EJECUCIÓN,modalidad_ejecucion,TEXTO,300,1,,,default,BAJA
+5.1,Anexo 5.1,8,CONTRATISTA,contratista,TEXTO,200,1,,,nombre,ALTA
+5.1,Anexo 5.1,9,IMPORTE DEL CONTRATO,importe_contrato,MONEDA,,1,,,monto,ALTA
+5.1,Anexo 5.1,10,MONTO AUTORIZADO DE INVERSIÓN / FEDERAL,monto_autorizado_inversion_federal,MONEDA,,1,,,monto,ALTA
+5.1,Anexo 5.1,11,MONTO AUTORIZADO DE INVERSIÓN / ESTATAL,monto_autorizado_inversion_estatal,MONEDA,,1,,,monto,ALTA
+5.1,Anexo 5.1,12,MONTO AUTORIZADO DE INVERSIÓN / MUNICIPAL,monto_autorizado_inversion_municipal,MONEDA,,1,,,monto,ALTA
+5.1,Anexo 5.1,13,IMPORTE PAGADO,importe_pagado,MONEDA,,1,,,monto,ALTA
+5.1,Anexo 5.1,14,EXPEDIENTE DE OBRA / NÚMERO DE LEGAJOS,expediente_obra_numero_legajos,ENTERO,,1,,,conteo,ALTA
+5.1,Anexo 5.1,15,EXPEDIENTE DE OBRA / NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,expediente_obra_numero_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+5.1,Anexo 5.1,16,EXPEDIENTE DE OBRA / TIPO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,expediente_obra_tipo_dispositivos_almacenamiento_digital,TEXTO,300,1,,,default,BAJA
+5.1,Anexo 5.1,17,EXPEDIENTE DE OBRA / DEL FOLIO,expediente_obra_folio,TEXTO,60,1,,,identificador,MEDIA
+5.1,Anexo 5.1,18,EXPEDIENTE DE OBRA / AL FOLIO,expediente_obra_folio_2,TEXTO,60,1,,,identificador,MEDIA
+5.1,Anexo 5.1,19,EXPEDIENTE DE OBRA / UBICACIÓN FISICA DE LA INFORMACIÓN O DOCUMENTACIÓN,expediente_obra_ubicacion_fisica_informacion_documentacion,TEXTO,300,1,,,ubicacion,ALTA
+5.1,Anexo 5.1,20,EXPEDIENTE DE OBRA / OBSERVACIONES,expediente_obra_observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+5.2,Anexo 5.2,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+5.2,Anexo 5.2,2,NÚMERO DE LA OBRA,numero_obra,TEXTO,60,1,,,identificador,MEDIA
+5.2,Anexo 5.2,3,NOMBRE,nombre,TEXTO,200,1,,,nombre,ALTA
+5.2,Anexo 5.2,4,LOCALIDAD,localidad,TEXTO,300,1,,,ubicacion,ALTA
+5.2,Anexo 5.2,5,FUENTE DE FINANCIAMIENTO,fuente_financiamiento,TEXTO,300,1,,,default,BAJA
+5.2,Anexo 5.2,6,MODALIDAD DE CONTRATACIÓN,modalidad_contratacion,TEXTO,300,1,,,default,BAJA
+5.2,Anexo 5.2,7,MODALIDAD DE EJECUCIÓN,modalidad_ejecucion,TEXTO,300,1,,,default,BAJA
+5.2,Anexo 5.2,8,CONTRATISTA,contratista,TEXTO,200,1,,,nombre,ALTA
+5.2,Anexo 5.2,9,IMPORTE DEL CONTRATO,importe_contrato,MONEDA,,1,,,monto,ALTA
+5.2,Anexo 5.2,10,MONTO DE INVERSIÓN AUTORIZADO / FEDERAL,monto_inversion_autorizado_federal,MONEDA,,1,,,monto,ALTA
+5.2,Anexo 5.2,11,MONTO DE INVERSIÓN AUTORIZADO / ESTATAL,monto_inversion_autorizado_estatal,MONEDA,,1,,,monto,ALTA
+5.2,Anexo 5.2,12,MONTO DE INVERSIÓN AUTORIZADO / MUNICIPAL,monto_inversion_autorizado_municipal,MONEDA,,1,,,monto,ALTA
+5.2,Anexo 5.2,13,IMPORTE DEVENGADO,importe_devengado,MONEDA,,1,,,monto,ALTA
+5.2,Anexo 5.2,14,% AVANCE FÍSICO,avance_fisico,DECIMAL,,1,,,porcentaje,MEDIA
+5.2,Anexo 5.2,15,IMPORTE PAGADO CON I.V.A INCLUIDO,importe_pagado_i_v_incluido,MONEDA,,1,,,monto,ALTA
+5.2,Anexo 5.2,16,IMPORTE PENDIENTE DE PAGAR POR LA ADMINISTRACIÓN ENTRANTE CON I.V.A. INCLUIDO,importe_pendiente_pagar_administracion_entrante_i_v_incluido,MONEDA,,1,,,monto,ALTA
+5.2,Anexo 5.2,17,IMPORTE DEL ANTICIPO PENDIENTE DE AMORTIZAR CON I.V.A. INCLUIDO,importe_anticipo_pendiente_amortizar_i_v_incluido,MONEDA,,1,,,monto,ALTA
+5.2,Anexo 5.2,18,EXPEDIENTE DE OBRA / NO. LEGAJOS,expediente_obra_no_legajos,ENTERO,,1,,,conteo,ALTA
+5.2,Anexo 5.2,19,EXPEDIENTE DE OBRA / NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,expediente_obra_numero_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+5.2,Anexo 5.2,20,EXPEDIENTE DE OBRA / DEL FOLIO,expediente_obra_folio,TEXTO,60,1,,,identificador,MEDIA
+5.2,Anexo 5.2,21,EXPEDIENTE DE OBRA / AL FOLIO,expediente_obra_folio_2,TEXTO,60,1,,,identificador,MEDIA
+5.2,Anexo 5.2,22,EXPEDIENTE DE OBRA / UBICACIÓN FISICA DE LA INFORMACIÓN,expediente_obra_ubicacion_fisica_informacion,TEXTO,300,1,,,ubicacion,ALTA
+5.2,Anexo 5.2,23,EXPEDIENTE DE OBRA / OBSERVACIONES,expediente_obra_observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,2,NOMBRE DE LA CUENTA DE EGRESO (CAPÍTULO DE GASTO),nombre_cuenta_egreso,TEXTO,60,1,,,identificador,MEDIA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,3,TIPO DE GASTO,tipo_gasto,CATALOGO,,1,TIPO_GASTO,ETIQUETADO; NO ETIQUETADO,columnas_marcar_x,ALTA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,4,PRESUPUESTO / APROBADO,presupuesto_aprobado,MONEDA,,1,,,monto,ALTA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,5,PRESUPUESTO / MODIFICADO (AMPLIACIONES Y REDUCCIONES),presupuesto_modificado,MONEDA,,1,,,monto,ALTA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,6,PRESUPUESTO / AUTORIZADO,presupuesto_autorizado,MONEDA,,1,,,monto,ALTA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,7,PRESUPUESTO / COMPROMETIDO,presupuesto_comprometido,MONEDA,,1,,,monto,ALTA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,8,PRESUPUESTO / DEVENGADO,presupuesto_devengado,MONEDA,,1,,,monto,ALTA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,9,PRESUPUESTO / EJERCIDO,presupuesto_ejercido,MONEDA,,1,,,monto,ALTA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,10,PRESUPUESTO / PAGADO,presupuesto_pagado,MONEDA,,1,,,monto,ALTA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,11,PRESUPUESTO / POR EJERCER (DISPONIBLE),presupuesto_ejercer,MONEDA,,1,,,monto,ALTA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,12,UBICACIÓN FÍSICA DE LA DOCUMENTACIÓN E INFORMACIÓN,ubicacion_fisica_documentacion_e_informacion,TEXTO,300,1,,,ubicacion,ALTA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,13,NOMBRE DEL RESPONSABLE,nombre_responsable,TEXTO,200,1,,,nombre,ALTA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,14,PUESTO/ CARGO,puesto_cargo,TEXTO,300,1,,,default,BAJA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,15,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,16,TIPO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,tipo_dispositivos_almacenamiento_digital,TEXTO,300,1,,,default,BAJA
+6.1,A_6.1 PRESUPUESTO DE EGRESOS,17,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+7.1,Anexo 7.1,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+7.1,Anexo 7.1,2,CÓDIFICACIÓN O CLAVE DE REGISTRO,codificacion_clave_registro,TEXTO,60,1,,,identificador,MEDIA
+7.1,Anexo 7.1,3,NOMBRE DEL DOCUMENTO,nombre_documento,TEXTO,200,1,,,nombre,ALTA
+7.1,Anexo 7.1,4,NOMBRE DEL RESPONSABLE O RESGUARDANTE,nombre_responsable_resguardante,TEXTO,200,1,,,nombre,ALTA
+7.1,Anexo 7.1,5,UBICACIÓN FISICA DEL DOCUMENTO O INFORMACIÓN,ubicacion_fisica_documento_informacion,TEXTO,300,1,,,ubicacion,ALTA
+7.1,Anexo 7.1,6,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+7.2,Anexo 7.2,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+7.2,Anexo 7.2,2,NÚMERO DE EXPEDIENTE,numero_expediente,TEXTO,60,1,,,identificador,MEDIA
+7.2,Anexo 7.2,3,NOMBRE DE LA PERSONA SERVIDORA PÚBLICA,nombre_persona_servidora_publica,TEXTO,200,1,,,nombre,ALTA
+7.2,Anexo 7.2,4,RFC,rfc,RFC,13,1,,,rfc,ALTA
+7.2,Anexo 7.2,5,CURP,curp,CURP,18,1,,,curp,ALTA
+7.2,Anexo 7.2,6,ÁREA O UNIDAD ADMISNITRATIVA DE ADSCRIPCIÓN,area_unidad_admisnitrativa_adscripcion,TEXTO,300,1,,,default,BAJA
+7.2,Anexo 7.2,7,PLAZA,plaza,TEXTO,60,1,,,identificador,MEDIA
+7.2,Anexo 7.2,8,PUESTO/CARGO,puesto_cargo,TEXTO,300,1,,,default,BAJA
+7.2,Anexo 7.2,9,CONTRATACIÓN,contratacion,CATALOGO,,1,TIPO_CONTRATACION,BASE; CONFIANZA; HONORARIOS,columnas_marcar_x,ALTA
+7.2,Anexo 7.2,10,PERCEPCIÓN MENSUAL BRUTA / SUELDO,percepcion_mensual_bruta_sueldo,MONEDA,,1,,,monto,ALTA
+7.2,Anexo 7.2,11,PERCEPCIÓN MENSUAL BRUTA / COMPENSACIÓN,percepcion_mensual_bruta_compensacion,MONEDA,,1,,,monto,ALTA
+7.2,Anexo 7.2,12,PERCEPCIÓN MENSUAL BRUTA / OTROS,percepcion_mensual_bruta_otros,MONEDA,,1,,,monto,ALTA
+7.2,Anexo 7.2,13,PERCEPCIÓN MENSUAL BRUTA / TOTAL PERCEPCIONES BRUTO,percepcion_mensual_bruta_total_percepciones_bruto,MONEDA,,1,,,monto,ALTA
+7.2,Anexo 7.2,14,DEDUCCIONES / ISR RETENIDO,deducciones_isr_retenido,MONEDA,,1,,,monto,ALTA
+7.2,Anexo 7.2,15,DEDUCCIONES / OTROS,deducciones_otros,MONEDA,,1,,,monto,ALTA
+7.2,Anexo 7.2,16,DEDUCCIONES / TOTAL DEDUCCIONES,deducciones_total_deducciones,MONEDA,,1,,,monto,ALTA
+7.3,Anexo 7.3,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+7.3,Anexo 7.3,2,NÚMERO DE EXPEDIENTE,numero_expediente,TEXTO,60,1,,,identificador,MEDIA
+7.3,Anexo 7.3,3,NOMBRE DE LA PERSONA SERVIDORA PÚBLICA,nombre_persona_servidora_publica,TEXTO,200,1,,,nombre,ALTA
+7.3,Anexo 7.3,4,PERFIL ACADÉMICO,perfil_academico,TEXTO,300,1,,,default,BAJA
+7.3,Anexo 7.3,5,GRADO MÁXIMO DE ESTUDIOS,grado_maximo_estudios,TEXTO,300,1,,,default,BAJA
+7.3,Anexo 7.3,6,GRADO MÁXIMO DE ESTUDIOS,grado_maximo_estudios_2,TEXTO,300,1,,,default,BAJA
+7.3,Anexo 7.3,7,UBICACIÓN FISICA DE LA INFORMACIÓN O DOCUMENTACIÓN,ubicacion_fisica_informacion_documentacion,TEXTO,300,1,,,ubicacion,ALTA
+7.3,Anexo 7.3,8,CONTACTO / TELÉFONO / CORREO ELECTRÓNICO,contacto_telefono_correo_electronico,TEXTO,300,1,,,default,BAJA
+7.3,Anexo 7.3,9,LICENCIA / CON GOCE DE SUELDO,licencia_goce_sueldo,MONEDA,,1,,,monto,ALTA
+7.3,Anexo 7.3,10,LICENCIA / SIN GOCE DE SUELDO,licencia_sin_goce_sueldo,MONEDA,,1,,,monto,ALTA
+7.3,Anexo 7.3,11,LICENCIA / TIPO,licencia_tipo,TEXTO,300,1,,,default,BAJA
+7.3,Anexo 7.3,12,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+7.4,Anexo_7.4 Plazas autorizadas,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+7.4,Anexo_7.4 Plazas autorizadas,2,CLAVE DE PLAZA,clave_plaza,TEXTO,60,1,,,identificador,MEDIA
+7.4,Anexo_7.4 Plazas autorizadas,3,PUESTO/CARGO,puesto_cargo,TEXTO,300,1,,,default,BAJA
+7.4,Anexo_7.4 Plazas autorizadas,4,NÚMERO DE PLAZAS / AUTORIZADAS,numero_plazas_autorizadas,TEXTO,300,1,,,default,BAJA
+7.4,Anexo_7.4 Plazas autorizadas,5,NÚMERO DE PLAZAS / OCUPADAS,numero_plazas_ocupadas,TEXTO,300,1,,,default,BAJA
+7.4,Anexo_7.4 Plazas autorizadas,6,NÚMERO DE PLAZAS / VACANTES,numero_plazas_vacantes,TEXTO,300,1,,,default,BAJA
+7.4,Anexo_7.4 Plazas autorizadas,7,CONTRATACIÓN,contratacion,CATALOGO,,1,TIPO_CONTRATACION,BASE; CONFIANZA; HONORARIOS,columnas_marcar_x,ALTA
+7.4,Anexo_7.4 Plazas autorizadas,8,NÚMERO TOTAL DE PLAZAS,numero_total_plazas,TEXTO,60,1,,,identificador,MEDIA
+7.4,Anexo_7.4 Plazas autorizadas,9,OBSERVACIONES O COMENTARIOS,observaciones_comentarios,TEXTO,1000,0,,,texto_largo,ALTA
+7.5,Anexo 7.5,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+7.5,Anexo 7.5,2,NÚMERO EXPEDIENTE,numero_expediente,TEXTO,60,1,,,identificador,MEDIA
+7.5,Anexo 7.5,3,NOMBRE DE LA PERSONA SERVIDORA PÚBLICA TRABAJADORA,nombre_persona_servidora_publica_trabajadora,TEXTO,200,1,,,nombre,ALTA
+7.5,Anexo 7.5,4,CLAVE DE PLAZA,clave_plaza,TEXTO,60,1,,,identificador,MEDIA
+7.5,Anexo 7.5,5,PUESTO/CARGO,puesto_cargo,TEXTO,300,1,,,default,BAJA
+7.5,Anexo 7.5,6,ÚLTIMO SUELDO BRUTO (MENSUAL),ultimo_sueldo_bruto,MONEDA,,1,,,monto,ALTA
+7.5,Anexo 7.5,7,UBICACIÓN FÍSICA DE LA DOCUMENTACIÓN E INFORMACIÓN,ubicacion_fisica_documentacion_e_informacion,TEXTO,300,1,,,ubicacion,ALTA
+7.5,Anexo 7.5,8,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+7.6,anexo-7.6 PASIVOS LABORALES,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+7.6,anexo-7.6 PASIVOS LABORALES,2,INFORMACIÓN / NÚMERO DE EXPEDIENTE,informacion_numero_expediente,TEXTO,60,1,,,identificador,MEDIA
+7.6,anexo-7.6 PASIVOS LABORALES,3,INFORMACIÓN / NOMBRE,informacion_nombre,TEXTO,200,1,,,nombre,ALTA
+7.6,anexo-7.6 PASIVOS LABORALES,4,INFORMACIÓN / ESTADO QUE GUARDA,informacion_estado_guarda,TEXTO,100,1,,,estatus,MEDIA
+7.6,anexo-7.6 PASIVOS LABORALES,5,DENOMINACIÓN DEL PASIVO,denominacion_pasivo,TEXTO,300,1,,,default,BAJA
+7.6,anexo-7.6 PASIVOS LABORALES,6,MOTIVO QUE LO ORIGINÓ,motivo_lo_origino,TEXTO,300,1,,,default,BAJA
+7.6,anexo-7.6 PASIVOS LABORALES,7,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+7.6,anexo-7.6 PASIVOS LABORALES,8,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+7.7,anexo_7.7 SUELDOS NO COBRADOS,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+7.7,anexo_7.7 SUELDOS NO COBRADOS,2,NÚMERO DE EXPEDIENTE,numero_expediente,TEXTO,60,1,,,identificador,MEDIA
+7.7,anexo_7.7 SUELDOS NO COBRADOS,3,NOMBRE DE LA PERSONA SERVIDORA PÚBLICA TRABAJADORA,nombre_persona_servidora_publica_trabajadora,TEXTO,200,1,,,nombre,ALTA
+7.7,anexo_7.7 SUELDOS NO COBRADOS,4,RFC,rfc,RFC,13,1,,,rfc,ALTA
+7.7,anexo_7.7 SUELDOS NO COBRADOS,5,CURP,curp,CURP,18,1,,,curp,ALTA
+7.7,anexo_7.7 SUELDOS NO COBRADOS,6,PLAZA,plaza,TEXTO,60,1,,,identificador,MEDIA
+7.7,anexo_7.7 SUELDOS NO COBRADOS,7,PUESTO/ACRGO,puesto_acrgo,TEXTO,300,1,,,default,BAJA
+7.7,anexo_7.7 SUELDOS NO COBRADOS,8,CONCEPTO,concepto,TEXTO,1000,1,,,texto_largo,ALTA
+7.7,anexo_7.7 SUELDOS NO COBRADOS,9,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+7.7,anexo_7.7 SUELDOS NO COBRADOS,10,MEDIO DE PAGO,medio_pago,TEXTO,300,1,,,default,BAJA
+7.7,anexo_7.7 SUELDOS NO COBRADOS,11,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+8.1.1,Anexo 8.1.1,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+8.1.1,Anexo 8.1.1,2,NÚMERO DE CONTRATO,numero_contrato,TEXTO,60,1,,,identificador,MEDIA
+8.1.1,Anexo 8.1.1,3,UBICACIÓN FISICA DEL CONTRATO,ubicacion_fisica_contrato,TEXTO,60,1,,,identificador,MEDIA
+8.1.1,Anexo 8.1.1,4,TIPO DE CONTRATO,tipo_contrato,CATALOGO,,1,TIPO_CONTRATO,ARRENDAMIENTO; BIENES; SERVICIO; OBRA PÚBLICA,columnas_marcar_x,ALTA
+8.1.1,Anexo 8.1.1,5,NOMBRE O RAZÓN SOCIAL DE EL/LA CONTRATISTA O PROVEEDOR/A,nombre_razon_social_contratista_proveedor,TEXTO,200,1,,,nombre,ALTA
+8.1.1,Anexo 8.1.1,6,OBJETO DEL CONTRATO,objeto_contrato,TEXTO,60,1,,,identificador,MEDIA
+8.1.1,Anexo 8.1.1,7,A MONTO CONTRATADO,monto_contratado,MONEDA,,1,,,monto,ALTA
+8.1.1,Anexo 8.1.1,8,B MONTO DEVENGADO,b_monto_devengado,MONEDA,,1,,,monto,ALTA
+8.1.1,Anexo 8.1.1,9,C = A - B SALDO COMPROMETIDO,c_b_saldo_comprometido,MONEDA,,1,,,monto,ALTA
+8.1.1,Anexo 8.1.1,10,MONTO PAGADO,monto_pagado,MONEDA,,1,,,monto,ALTA
+8.1.1,Anexo 8.1.1,11,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+8.1.2,Anexo 8.1.2,1,PÓLIZA DE REGISTRO CONTABLE,poliza_registro_contable,TEXTO,60,1,,,identificador,MEDIA
+8.1.2,Anexo 8.1.2,2,LISTADO DE CUENTAS (HASTA 5o. NIVEL),listado_cuentas,TEXTO,60,1,,,identificador,MEDIA
+8.1.2,Anexo 8.1.2,3,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+8.1.3,Anexo 8.1.3,1,PÓLIZA DE REGISTRO CONTABLE,poliza_registro_contable,TEXTO,60,1,,,identificador,MEDIA
+8.1.3,Anexo 8.1.3,2,LISTADO DE CUENTAS (HASTA 5o. NIVEL),listado_cuentas,TEXTO,60,1,,,identificador,MEDIA
+8.1.3,Anexo 8.1.3,3,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+8.2,Anexo 8.2 CONVENIOS,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+8.2,Anexo 8.2 CONVENIOS,2,TIPO ACUERDO/CONVENIO COORDINACIÓN/COLABORACIÓN,tipo_acuerdo_convenio_coordinacion_colaboracion,CATALOGO,,1,TIPO_ACUERDO_CONVENIO_COORDINACION_COLABORACION,ACUERDO DE COORDINACIÓN; CONVENIO DE COORDINACIÓN; ACUERDO DE COLABORACIÓN; CONVENIO DE COLABORACIÓN,lista_desplegable,ALTA
+8.2,Anexo 8.2 CONVENIOS,3,BIENES,bienes,TEXTO,300,1,,,default,BAJA
+8.2,Anexo 8.2 CONVENIOS,4,SERVICIO,servicio,TEXTO,300,1,,,default,BAJA
+8.2,Anexo 8.2 CONVENIOS,5,OBRA PÚBLICA,obra_publica,TEXTO,300,1,,,default,BAJA
+8.2,Anexo 8.2 CONVENIOS,6,OTRO,otro,TEXTO,300,1,,,default,BAJA
+8.2,Anexo 8.2 CONVENIOS,7,NOMBRE DE LA PERSONAS PROVEEDORA DE BIENES O SERVICIOS,nombre_personas_proveedora_bienes_servicios,TEXTO,200,1,,,nombre,ALTA
+8.2,Anexo 8.2 CONVENIOS,8,PARTES INTERVINIENTES,partes_intervinientes,TEXTO,300,1,,,default,BAJA
+8.2,Anexo 8.2 CONVENIOS,9,OBJETO DEL ACUERDO O CONVENIO,objeto_acuerdo_convenio,TEXTO,1000,1,,,texto_largo,ALTA
+8.2,Anexo 8.2 CONVENIOS,10,MONTO DEL COMPROMISO,monto_compromiso,MONEDA,,1,,,monto,ALTA
+8.2,Anexo 8.2 CONVENIOS,11,VIGENCIA/PERIODO,vigencia_periodo,TEXTO,300,1,,,default,BAJA
+8.2,Anexo 8.2 CONVENIOS,12,UBICACIÓN FÍSICA DE LA INFORMACIÓN O DOCUMENTACIÓN,ubicacion_fisica_informacion_documentacion,TEXTO,300,1,,,ubicacion,ALTA
+8.2,Anexo 8.2 CONVENIOS,13,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+8.3,ANEXO 8.3 Intergubernamentales,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+8.3,ANEXO 8.3 Intergubernamentales,2,TIPO DE BIEN O SERVICIO,tipo_bien_servicio,CATALOGO,,1,TIPO_BIEN_SERVICIO,BIENES; SERVICIO; OTRO,columnas_marcar_x,ALTA
+8.3,ANEXO 8.3 Intergubernamentales,3,NOMBRE DE LA ENTIDAD,nombre_entidad,TEXTO,200,1,,,nombre,ALTA
+8.3,ANEXO 8.3 Intergubernamentales,4,OBJETO DEL CONVENIO,objeto_convenio,TEXTO,1000,1,,,texto_largo,ALTA
+8.3,ANEXO 8.3 Intergubernamentales,5,MONTO CONVENIDO,monto_convenido,MONEDA,,1,,,monto,ALTA
+8.3,ANEXO 8.3 Intergubernamentales,6,UBICACIÓN FÍSICA DE LA DOCUMENTACIÓN O INFORMACIÓN,ubicacion_fisica_documentacion_informacion,TEXTO,300,1,,,ubicacion,ALTA
+8.3,ANEXO 8.3 Intergubernamentales,7,NOMBRE DE RESPONSABLE,nombre_responsable,TEXTO,200,1,,,nombre,ALTA
+8.3,ANEXO 8.3 Intergubernamentales,8,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+9.1,ANEXO 9.1 PLANEACIÓN,1,(B)NÚMERO / A9.1-O1-E1,numero_a9_1_o1_e1,TEXTO,300,1,,,default,BAJA
+9.1,ANEXO 9.1 PLANEACIÓN,2,"(C) DOCUMENTO O INFORMACIÓN PRESENTAR EN FORMATO IMPRESO Y/O DIGITAL (PDF PREFERENTEMENTE), EL DOCUMENTO, LA EVIDENCIA, INFORMACIÓN Y/O DATOS SIGUIENTES: / Plan Municipal de Desarrollo (PMD) 2021-2024, y en su caso, las modificaciones de dicho documento estratégico.",documento_informacion_presentar_formato_impreso_digital_docu,TEXTO,300,1,,,default,BAJA
+9.1,ANEXO 9.1 PLANEACIÓN,3,"(D) TIPO DE ARCHIVO (DIGITAL, IMPRESO O AMBOS)",tipo_archivo,TEXTO,300,1,,,default,BAJA
+9.1,ANEXO 9.1 PLANEACIÓN,4,(E) NÚMERO DE FOJAS,numero_fojas,ENTERO,,1,,,conteo,ALTA
+9.1,ANEXO 9.1 PLANEACIÓN,5,(F)UBICACIÓN FÍSICA DE LA DOCUMENTACIÓN E INFORMACIÓN,ubicacion_fisica_documentacion_e_informacion,TEXTO,300,1,,,ubicacion,ALTA
+9.1,ANEXO 9.1 PLANEACIÓN,6,(G) DENOMINACIÓN DEL DOCUMENTO O INFORMACIÓN,denominacion_documento_informacion,TEXTO,300,1,,,default,BAJA
+9.1,ANEXO 9.1 PLANEACIÓN,7,(H) NOMBRE DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,nombre_resguardante_responsable_generar_publicar_documento_i,TEXTO,200,1,,,nombre,ALTA
+9.1,ANEXO 9.1 PLANEACIÓN,8,(I) UNIDAD ADMINISTRATIVA DE ADSCRIPCIÓN DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,unidad_administrativa_adscripcion_resguardante_responsable_g,TEXTO,200,1,,,nombre,ALTA
+9.1,ANEXO 9.1 PLANEACIÓN,9,(J) OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+9.2,ANEXO 9.2 PROGRAMACIÓN,1,(B)NÚMERO / A9.2-O1-E1-21,numero_a9_2_o1_e1_21,TEXTO,300,1,,,default,BAJA
+9.2,ANEXO 9.2 PROGRAMACIÓN,2,"(C) DOCUMENTO O INFORMACIÓN PRESENTAR EN FORMATO IMPRESO Y/O DIGITAL (PDF PREFERENTEMENTE), EL DOCUMENTO, LA EVIDENCIA, INFORMACIÓN Y/O DATOS SIGUIENTES: / Documentos normativos del proceso de Programación 2021, como: **Manual de programación. **Guía de la estructura programática. **Lineamientos y/o directrices para la modificación de los Pp.",documento_informacion_presentar_formato_impreso_digital_docu,TEXTO,300,1,,,default,BAJA
+9.2,ANEXO 9.2 PROGRAMACIÓN,3,"(D) TIPO DE ARCHIVO (DIGITAL, IMPRESO O AMBOS)",tipo_archivo,TEXTO,300,1,,,default,BAJA
+9.2,ANEXO 9.2 PROGRAMACIÓN,4,(E) NÚMERO DE FOJAS,numero_fojas,ENTERO,,1,,,conteo,ALTA
+9.2,ANEXO 9.2 PROGRAMACIÓN,5,(F)UBICACIÓN FÍSICA DE LA DOCUMENTACIÓN E INFORMACIÓN,ubicacion_fisica_documentacion_e_informacion,TEXTO,300,1,,,ubicacion,ALTA
+9.2,ANEXO 9.2 PROGRAMACIÓN,6,(G) DENOMINACIÓN DEL DOCUMENTO O INFORMACIÓN,denominacion_documento_informacion,TEXTO,300,1,,,default,BAJA
+9.2,ANEXO 9.2 PROGRAMACIÓN,7,(H) NOMBRE DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,nombre_resguardante_responsable_generar_publicar_documento_i,TEXTO,200,1,,,nombre,ALTA
+9.2,ANEXO 9.2 PROGRAMACIÓN,8,(I) UNIDAD ADMINISTRATIVA DE ADSCRIPCIÓN DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,unidad_administrativa_adscripcion_resguardante_responsable_g,TEXTO,200,1,,,nombre,ALTA
+9.2,ANEXO 9.2 PROGRAMACIÓN,9,(J) OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+9.3,ANEXO 9.3 PRESUPUESTACIÓN,1,(B)NÚMERO / A9.3-O1-E1-21,numero_a9_3_o1_e1_21,TEXTO,300,1,,,default,BAJA
+9.3,ANEXO 9.3 PRESUPUESTACIÓN,2,"(C) DOCUMENTO O INFORMACIÓN PRESENTAR EN FORMATO IMPRESO Y/O DIGITAL (PDF PREFERENTEMENTE), EL DOCUMENTO, LA EVIDENCIA, INFORMACIÓN Y/O DATOS SIGUIENTES: / Estado Analítico del Ejercicio del Presupuesto de Egresos por Clasificación Programática. Lo anterior, para el primer, segundo, tercer y cuarto trimestre de 2021.",documento_informacion_presentar_formato_impreso_digital_docu,MONEDA,,1,,,monto,ALTA
+9.3,ANEXO 9.3 PRESUPUESTACIÓN,3,"(D) TIPO DE ARCHIVO (DIGITAL, IMPRESO O AMBOS)",tipo_archivo,TEXTO,300,1,,,default,BAJA
+9.3,ANEXO 9.3 PRESUPUESTACIÓN,4,(E) NÚMERO DE FOJAS,numero_fojas,ENTERO,,1,,,conteo,ALTA
+9.3,ANEXO 9.3 PRESUPUESTACIÓN,5,(F)UBICACIÓN FÍSICA DE LA DOCUMENTACIÓN E INFORMACIÓN,ubicacion_fisica_documentacion_e_informacion,TEXTO,300,1,,,ubicacion,ALTA
+9.3,ANEXO 9.3 PRESUPUESTACIÓN,6,(G) DENOMINACIÓN DEL DOCUMENTO O INFORMACIÓN,denominacion_documento_informacion,TEXTO,300,1,,,default,BAJA
+9.3,ANEXO 9.3 PRESUPUESTACIÓN,7,(H) NOMBRE DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,nombre_resguardante_responsable_generar_publicar_documento_i,TEXTO,200,1,,,nombre,ALTA
+9.3,ANEXO 9.3 PRESUPUESTACIÓN,8,(I) UNIDAD ADMINISTRATIVA DE ADSCRIPCIÓN DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,unidad_administrativa_adscripcion_resguardante_responsable_g,TEXTO,200,1,,,nombre,ALTA
+9.3,ANEXO 9.3 PRESUPUESTACIÓN,9,(J) OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+9.4,ANEXO 9.4 SEGUIMIENTO,1,(B)NÚMERO / A9.4-O1-E1-21,numero_a9_4_o1_e1_21,TEXTO,300,1,,,default,BAJA
+9.4,ANEXO 9.4 SEGUIMIENTO,2,"(C) DOCUMENTO O INFORMACIÓN PRESENTAR EN FORMATO IMPRESO Y/O DIGITAL (PDF PREFERENTEMENTE), EL DOCUMENTO, LA EVIDENCIA, INFORMACIÓN Y/O DATOS SIGUIENTES: / Informe o resumen ejecutivo sobre el avance en el cumplimiento de las metas de los indicadores estratégicos establecidos en el Plan Municipal de Desarrollo de la Entidad Fiscalizada correspondiente a 2021.",documento_informacion_presentar_formato_impreso_digital_docu,TEXTO,300,1,,,default,BAJA
+9.4,ANEXO 9.4 SEGUIMIENTO,3,"(D) TIPO DE ARCHIVO (DIGITAL, IMPRESO O AMBOS)",tipo_archivo,TEXTO,300,1,,,default,BAJA
+9.4,ANEXO 9.4 SEGUIMIENTO,4,(E) NÚMERO DE FOJAS,numero_fojas,ENTERO,,1,,,conteo,ALTA
+9.4,ANEXO 9.4 SEGUIMIENTO,5,(F)UBICACIÓN FÍSICA DE LA DOCUMENTACIÓN E INFORMACIÓN,ubicacion_fisica_documentacion_e_informacion,TEXTO,300,1,,,ubicacion,ALTA
+9.4,ANEXO 9.4 SEGUIMIENTO,6,(G) DENOMINACIÓN DEL DOCUMENTO O INFORMACIÓN,denominacion_documento_informacion,TEXTO,300,1,,,default,BAJA
+9.4,ANEXO 9.4 SEGUIMIENTO,7,(H) NOMBRE DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,nombre_resguardante_responsable_generar_publicar_documento_i,TEXTO,200,1,,,nombre,ALTA
+9.4,ANEXO 9.4 SEGUIMIENTO,8,(I) UNIDAD ADMINISTRATIVA DE ADSCRIPCIÓN DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,unidad_administrativa_adscripcion_resguardante_responsable_g,TEXTO,200,1,,,nombre,ALTA
+9.4,ANEXO 9.4 SEGUIMIENTO,9,(J) OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+9.5,ANEXO 9.5 EVALUACIÓN,1,(B)NÚMERO / A9.5-O1-E1-21,numero_a9_5_o1_e1_21,TEXTO,300,1,,,default,BAJA
+9.5,ANEXO 9.5 EVALUACIÓN,2,"(C) DOCUMENTO O INFORMACIÓN PRESENTAR EN FORMATO IMPRESO Y/O DIGITAL (PDF PREFERENTEMENTE), EL DOCUMENTO, LA EVIDENCIA, INFORMACIÓN Y/O DATOS SIGUIENTES: / Programa Anual de Evaluación en el que se establezcan las acciones de seguimiento y evaluación del desempeño programadas para realizar por parte de la Entidad Fiscalizada en el marco del Sistema de Evaluación de Desempeño de la Administración Pública Municipal durante 2021.",documento_informacion_presentar_formato_impreso_digital_docu,TEXTO,1000,1,,,texto_largo,ALTA
+9.5,ANEXO 9.5 EVALUACIÓN,3,"(D) TIPO DE ARCHIVO (DIGITAL, IMPRESO O AMBOS)",tipo_archivo,TEXTO,300,1,,,default,BAJA
+9.5,ANEXO 9.5 EVALUACIÓN,4,(E) NÚMERO DE FOJAS,numero_fojas,ENTERO,,1,,,conteo,ALTA
+9.5,ANEXO 9.5 EVALUACIÓN,5,(F)UBICACIÓN FÍSICA DE LA DOCUMENTACIÓN E INFORMACIÓN,ubicacion_fisica_documentacion_e_informacion,TEXTO,300,1,,,ubicacion,ALTA
+9.5,ANEXO 9.5 EVALUACIÓN,6,(G) DENOMINACIÓN DEL DOCUMENTO O INFORMACIÓN,denominacion_documento_informacion,TEXTO,300,1,,,default,BAJA
+9.5,ANEXO 9.5 EVALUACIÓN,7,(H) NOMBRE DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,nombre_resguardante_responsable_generar_publicar_documento_i,TEXTO,200,1,,,nombre,ALTA
+9.5,ANEXO 9.5 EVALUACIÓN,8,(I) UNIDAD ADMINISTRATIVA DE ADSCRIPCIÓN DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,unidad_administrativa_adscripcion_resguardante_responsable_g,TEXTO,200,1,,,nombre,ALTA
+9.5,ANEXO 9.5 EVALUACIÓN,9,(J) OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+9.6,ANEXO 9.6 P. CIUDADANA,1,(B)NÚMERO / A9.6-O1-E1-21,numero_a9_6_o1_e1_21,TEXTO,300,1,,,default,BAJA
+9.6,ANEXO 9.6 P. CIUDADANA,2,"(C) DOCUMENTO O INFORMACIÓN PRESENTAR EN FORMATO IMPRESO Y/O DIGITAL (PDF PREFERENTEMENTE), EL DOCUMENTO, LA EVIDENCIA, INFORMACIÓN Y/O DATOS SIGUIENTES: / Conformación y aprobación del Comité de Planeación para el Desarrollo Municipal 2021, de acuerdo a lo señalado en el artículo 116 de la Ley Orgánica Municipal.",documento_informacion_presentar_formato_impreso_digital_docu,TEXTO,300,1,,,default,BAJA
+9.6,ANEXO 9.6 P. CIUDADANA,3,"(D) TIPO DE ARCHIVO (DIGITAL, IMPRESO O AMBOS)",tipo_archivo,TEXTO,300,1,,,default,BAJA
+9.6,ANEXO 9.6 P. CIUDADANA,4,(E) NÚMERO DE FOJAS,numero_fojas,ENTERO,,1,,,conteo,ALTA
+9.6,ANEXO 9.6 P. CIUDADANA,5,(F)UBICACIÓN FÍSICA DE LA DOCUMENTACIÓN E INFORMACIÓN,ubicacion_fisica_documentacion_e_informacion,TEXTO,300,1,,,ubicacion,ALTA
+9.6,ANEXO 9.6 P. CIUDADANA,6,(G) DENOMINACIÓN DEL DOCUMENTO O INFORMACIÓN,denominacion_documento_informacion,TEXTO,300,1,,,default,BAJA
+9.6,ANEXO 9.6 P. CIUDADANA,7,(H) NOMBRE DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,nombre_resguardante_responsable_generar_publicar_documento_i,TEXTO,200,1,,,nombre,ALTA
+9.6,ANEXO 9.6 P. CIUDADANA,8,(I) UNIDAD ADMINISTRATIVA DE ADSCRIPCIÓN DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,unidad_administrativa_adscripcion_resguardante_responsable_g,TEXTO,200,1,,,nombre,ALTA
+9.6,ANEXO 9.6 P. CIUDADANA,9,(J) OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+9.7,ANEXO 9.7 PERSPECTIVA DE GÉNER,1,(B)NÚMERO / A9.7-O1-E1,numero_a9_7_o1_e1,TEXTO,300,1,,,default,BAJA
+9.7,ANEXO 9.7 PERSPECTIVA DE GÉNER,2,"(C) DOCUMENTO O INFORMACIÓN PRESENTAR EN FORMATO IMPRESO Y/O DIGITAL (PDF PREFERENTEMENTE), EL DOCUMENTO, LA EVIDENCIA, INFORMACIÓN Y/O DATOS SIGUIENTES: / Evidencia del seguimiento a los objetivos, indicadores y/o metas del PMD, que consideraron elementos de perspectiva de género.",documento_informacion_presentar_formato_impreso_digital_docu,TEXTO,300,1,,,default,BAJA
+9.7,ANEXO 9.7 PERSPECTIVA DE GÉNER,3,"(D) TIPO DE ARCHIVO (DIGITAL, IMPRESO O AMBOS)",tipo_archivo,TEXTO,300,1,,,default,BAJA
+9.7,ANEXO 9.7 PERSPECTIVA DE GÉNER,4,(E) NÚMERO DE FOJAS,numero_fojas,ENTERO,,1,,,conteo,ALTA
+9.7,ANEXO 9.7 PERSPECTIVA DE GÉNER,5,(F)UBICACIÓN FÍSICA DE LA DOCUMENTACIÓN E INFORMACIÓN,ubicacion_fisica_documentacion_e_informacion,TEXTO,300,1,,,ubicacion,ALTA
+9.7,ANEXO 9.7 PERSPECTIVA DE GÉNER,6,(G) DENOMINACIÓN DEL DOCUMENTO O INFORMACIÓN,denominacion_documento_informacion,TEXTO,300,1,,,default,BAJA
+9.7,ANEXO 9.7 PERSPECTIVA DE GÉNER,7,(H) NOMBRE DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,nombre_resguardante_responsable_generar_publicar_documento_i,TEXTO,200,1,,,nombre,ALTA
+9.7,ANEXO 9.7 PERSPECTIVA DE GÉNER,8,(I) UNIDAD ADMINISTRATIVA DE ADSCRIPCIÓN DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,unidad_administrativa_adscripcion_resguardante_responsable_g,TEXTO,200,1,,,nombre,ALTA
+9.7,ANEXO 9.7 PERSPECTIVA DE GÉNER,9,(J) OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+9.8,ANEXO 9.8 CONTROL INTERNO,1,(B)NÚMERO / A9.8-O1-E1,numero_a9_8_o1_e1,TEXTO,300,1,,,default,BAJA
+9.8,ANEXO 9.8 CONTROL INTERNO,2,"(C) DOCUMENTO O INFORMACIÓN PRESENTAR EN FORMATO IMPRESO Y/O DIGITAL (PDF PREFERENTEMENTE), EL DOCUMENTO, LA EVIDENCIA, INFORMACIÓN Y/O DATOS SIGUIENTES: / Marco normativo adecuado para la implementación y consolidación de un Sistema de Control Interno Institucional.",documento_informacion_presentar_formato_impreso_digital_docu,TEXTO,200,1,,,nombre,ALTA
+9.8,ANEXO 9.8 CONTROL INTERNO,3,"(D) TIPO DE ARCHIVO (DIGITAL, IMPRESO O AMBOS)",tipo_archivo,TEXTO,300,1,,,default,BAJA
+9.8,ANEXO 9.8 CONTROL INTERNO,4,(E) NÚMERO DE FOJAS,numero_fojas,ENTERO,,1,,,conteo,ALTA
+9.8,ANEXO 9.8 CONTROL INTERNO,5,(F)UBICACIÓN FÍSICA DE LA DOCUMENTACIÓN E INFORMACIÓN,ubicacion_fisica_documentacion_e_informacion,TEXTO,300,1,,,ubicacion,ALTA
+9.8,ANEXO 9.8 CONTROL INTERNO,6,(G) DENOMINACIÓN DEL DOCUMENTO O INFORMACIÓN,denominacion_documento_informacion,TEXTO,300,1,,,default,BAJA
+9.8,ANEXO 9.8 CONTROL INTERNO,7,(H) NOMBRE DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,nombre_resguardante_responsable_generar_publicar_documento_i,TEXTO,200,1,,,nombre,ALTA
+9.8,ANEXO 9.8 CONTROL INTERNO,8,(I) UNIDAD ADMINISTRATIVA DE ADSCRIPCIÓN DEL RESGUARDANTE O RESPONSABLE DE GENERAR O PUBLICAR EL DOCUMENTO O INFORMACIÓN,unidad_administrativa_adscripcion_resguardante_responsable_g,TEXTO,200,1,,,nombre,ALTA
+9.8,ANEXO 9.8 CONTROL INTERNO,9,(J) OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+10.1,Anexo 10.1,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.1,Anexo 10.1,2,NOMBRE DEL FORMATO,nombre_formato,TEXTO,200,1,,,nombre,ALTA
+10.1,Anexo 10.1,3,NÚMERO DE FORMATO,numero_formato,TEXTO,300,1,,,default,BAJA
+10.1,Anexo 10.1,4,FOLIOS / DEL,folios,TEXTO,300,1,,,default,BAJA
+10.1,Anexo 10.1,5,FOLIOS / AL,folios_2,TEXTO,300,1,,,default,BAJA
+10.1,Anexo 10.1,6,PRECIO UNITARIO,precio_unitario,MONEDA,,1,,,monto,ALTA
+10.1,Anexo 10.1,7,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+10.2.1,Anexo 10.2.1,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.2.1,Anexo 10.2.1,2,LISTADO DE CUENTAS (HASTA 5o. NIVEL),listado_cuentas,TEXTO,60,1,,,identificador,MEDIA
+10.2.1,Anexo 10.2.1,3,CLASIFICADOR POR OBJETO DEL GASTO (HASTA PARTIDA ESPECÍFICA),clasificador_objeto_gasto,TEXTO,60,1,,,identificador,MEDIA
+10.2.1,Anexo 10.2.1,4,CÓDIGO DE LA RELACIÓN DE BIENES QUE COMPONE EL PATRIMONIO,codigo_relacion_bienes_compone_patrimonio,TEXTO,60,1,,,identificador,MEDIA
+10.2.1,Anexo 10.2.1,5,TIPO DE DOCUMENTO,tipo_documento,CATALOGO,,1,TIPO_DOCUMENTO,MINUTA; ESCRITURA; CONTRATO DE COMPRA - VENTA; CERTIFICADO PARCELARIO; OTRO (ESPECIFIQUE),columnas_marcar_x,ALTA
+10.2.1,Anexo 10.2.1,6,DESCRIPCIÓN DEL USO DEL INMUEBLE,descripcion_uso_inmueble,TEXTO,1000,1,,,texto_largo,ALTA
+10.2.1,Anexo 10.2.1,7,VALOR CATASTRAL,valor_catastral,MONEDA,,1,,,monto,ALTA
+10.2.1,Anexo 10.2.1,8,UBICACIÓN DEL BIEN INMUEBLE,ubicacion_bien_inmueble,TEXTO,300,1,,,ubicacion,ALTA
+10.2.1,Anexo 10.2.1,9,ÁREA O UNIDAD ADMINISTRATIVA RESGUARDANTE,area_unidad_administrativa_resguardante,TEXTO,200,1,,,nombre,ALTA
+10.2.2,Anexo 10.2.2,1,CÓDIGO DE LA RELACIÓN DE BIENES QUE COMPONE EL PATRIMONIO,codigo_relacion_bienes_compone_patrimonio,TEXTO,60,1,,,identificador,MEDIA
+10.2.2,Anexo 10.2.2,2,PÓLIZA DE REGISTRO CONTABLE,poliza_registro_contable,TEXTO,60,1,,,identificador,MEDIA
+10.2.2,Anexo 10.2.2,3,EJERCICIO DE REGISTRO CONTABLE,ejercicio_registro_contable,ENTERO,,1,,,anio,MEDIA
+10.2.2,Anexo 10.2.2,4,LISTADO DE CUENTAS (HASTA 5o. NIVEL),listado_cuentas,TEXTO,60,1,,,identificador,MEDIA
+10.2.2,Anexo 10.2.2,5,CLASIFICADOR POR OBJETO DEL GASTO (HASTA PARTIDA ESPECÍFICA),clasificador_objeto_gasto,TEXTO,60,1,,,identificador,MEDIA
+10.2.2,Anexo 10.2.2,6,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+10.3,Anexo 10.3,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.3,Anexo 10.3,2,LISTADO DE CUENTAS (HASTA 5o. NIVEL),listado_cuentas,TEXTO,60,1,,,identificador,MEDIA
+10.3,Anexo 10.3,3,CLASIFICADOR POR OBJETO DEL GASTO (HASTA PARTIDA ESPECÍFICA) (SOLO PARA LAS ADQUISICIONES EN 2024),clasificador_objeto_gasto,TEXTO,60,1,,,identificador,MEDIA
+10.3,Anexo 10.3,4,CÓDIGO DE LA RELACIÓN DE BIENES QUE COMPONE EL PATRIMONIO,codigo_relacion_bienes_compone_patrimonio,TEXTO,60,1,,,identificador,MEDIA
+10.3,Anexo 10.3,5,NÚMERO O FOLIO DEL COMPROBANTE FISCAL,numero_folio_comprobante_fiscal,TEXTO,60,1,,,identificador,MEDIA
+10.3,Anexo 10.3,6,CONCEPTO,concepto,TEXTO,1000,1,,,texto_largo,ALTA
+10.3,Anexo 10.3,7,DESCRIPCIÓN DETALLADA,descripcion_detallada,TEXTO,1000,1,,,texto_largo,ALTA
+10.3,Anexo 10.3,8,ESTADO FÍSICO,estado_fisico,CATALOGO,,1,ESTADO_FISICO,BUENO; REGULAR; MALO,columnas_marcar_x,ALTA
+10.3,Anexo 10.3,9,COSTO DE ADQUISICIÓN,costo_adquisicion,MONEDA,,1,,,monto,ALTA
+10.3,Anexo 10.3,10,NOMBRE DEL RESGUARDANTE,nombre_resguardante,TEXTO,200,1,,,nombre,ALTA
+10.3,Anexo 10.3,11,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+10.4,Anexo 10.4,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.4,Anexo 10.4,2,RESPONSABLE,responsable,TEXTO,200,1,,,nombre,ALTA
+10.4,Anexo 10.4,3,CARACTERÍSTICAS DE LA CAJA / MARCA,caracteristicas_caja_marca,TEXTO,300,1,,,default,BAJA
+10.4,Anexo 10.4,4,CARACTERÍSTICAS DE LA CAJA / MODELO,caracteristicas_caja_modelo,TEXTO,300,1,,,default,BAJA
+10.4,Anexo 10.4,5,CARACTERÍSTICAS DE LA CAJA / SERIE,caracteristicas_caja_serie,TEXTO,60,1,,,identificador,MEDIA
+10.4,Anexo 10.4,6,UBICACIÓN,ubicacion,TEXTO,300,1,,,ubicacion,ALTA
+10.4,Anexo 10.4,7,COMBINACIÓN Y/O LLAVES,combinacion_llaves,TEXTO,300,1,,,default,BAJA
+10.5,Anexo 10.5,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.5,Anexo 10.5,2,LISTADO DE CUENTAS (HASTA 5o. NIVEL),listado_cuentas,TEXTO,60,1,,,identificador,MEDIA
+10.5,Anexo 10.5,3,CÓDIGO EN EL CLASIFICADOR POR OBJETO DEL GASTO (HASTA CUARTO NIVEL DE PARTIDA ESPECÍFICA),codigo_clasificador_objeto_gasto,TEXTO,60,1,,,identificador,MEDIA
+10.5,Anexo 10.5,4,NOMBRE DE LOS MATERIALES Y SUMINISTROS DE CONSUMO,nombre_materiales_suministros_consumo,TEXTO,200,1,,,nombre,ALTA
+10.5,Anexo 10.5,5,MARCA,marca,TEXTO,300,1,,,default,BAJA
+10.5,Anexo 10.5,6,MODELO,modelo,TEXTO,300,1,,,default,BAJA
+10.5,Anexo 10.5,7,ESTADO FÍSICO,estado_fisico,CATALOGO,,1,ESTADO_FISICO,BUENO; REGULAR; MALO,columnas_marcar_x,ALTA
+10.5,Anexo 10.5,8,SI,si,TEXTO,300,1,,,default,BAJA
+10.5,Anexo 10.5,9,NO,no,ENTERO,,1,,,consecutivo,BAJA
+10.5,Anexo 10.5,10,UNIDAD DE MEDIDA,unidad_medida,TEXTO,300,1,,,default,BAJA
+10.5,Anexo 10.5,11,CANTIDAD,cantidad,ENTERO,,1,,,conteo,ALTA
+10.5,Anexo 10.5,12,COSTO UNITARIO,costo_unitario,MONEDA,,1,,,monto,ALTA
+10.5,Anexo 10.5,13,COSTO TOTAL DE ADQUISICIÓN,costo_total_adquisicion,MONEDA,,1,,,monto,ALTA
+10.6,Anexo 10.6,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.6,Anexo 10.6,2,LISTADO DE CUENTAS (HASTA 5o. NIVEL),listado_cuentas,TEXTO,60,1,,,identificador,MEDIA
+10.6,Anexo 10.6,3,EJERCICIO EN EL QUE SE REGISTRÓ CONTABLEMENTE,ejercicio_registro_contablemente,ENTERO,,1,,,anio,MEDIA
+10.6,Anexo 10.6,4,CLASIFICADOR POR OBJETO DEL GASTO (HASTA PARTIDA ESPECÍFICA),clasificador_objeto_gasto,TEXTO,60,1,,,identificador,MEDIA
+10.6,Anexo 10.6,5,CÓDIGO DE LA RELACIÓN DE BIENES QUE COMPONE EL PATRIMONIO,codigo_relacion_bienes_compone_patrimonio,TEXTO,60,1,,,identificador,MEDIA
+10.6,Anexo 10.6,6,DESCRIPCIÓN DEL USO DEL INMUEBLE,descripcion_uso_inmueble,TEXTO,1000,1,,,texto_largo,ALTA
+10.6,Anexo 10.6,7,DOCUMENTO CON EL QUE SE ACREDITA LA POSESIÓN Y/O PROPIEDAD,documento_acredita_posesion_propiedad,TEXTO,300,1,,,default,BAJA
+10.6,Anexo 10.6,8,VALOR CATASTRAL,valor_catastral,MONEDA,,1,,,monto,ALTA
+10.6,Anexo 10.6,9,UBICACIÓN DEL BIEN INMUEBLE,ubicacion_bien_inmueble,TEXTO,300,1,,,ubicacion,ALTA
+10.6,Anexo 10.6,10,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+10.7,Anexo 10.7,1,IMPRESIÓN DE SELLO OFICIAL EN USO Y DESUSO,impresion_sello_oficial_uso_desuso,TEXTO,300,1,,,default,BAJA
+10.8,Anexo_10.8 NUMTELEFONOS,1,NÚMERO TELEFÓNICO,numero_telefonico,TEXTO,300,1,,,default,BAJA
+10.8,Anexo_10.8 NUMTELEFONOS,2,COMPAÑÍA TELEFÓNICA,compania_telefonica,TEXTO,300,1,,,default,BAJA
+10.8,Anexo_10.8 NUMTELEFONOS,3,MÓVIL O FIJO,movil_fijo,TEXTO,300,1,,,default,BAJA
+10.8,Anexo_10.8 NUMTELEFONOS,4,ACTIVA O DESACTIVADA,activa_desactivada,TEXTO,300,1,,,default,BAJA
+10.8,Anexo_10.8 NUMTELEFONOS,5,MESES PENDIENTES DE PAGO,meses_pendientes_pago,TEXTO,300,1,,,default,BAJA
+10.8,Anexo_10.8 NUMTELEFONOS,6,IMPORTE PENDIENTE DE PAGO,importe_pendiente_pago,MONEDA,,1,,,monto,ALTA
+10.8,Anexo_10.8 NUMTELEFONOS,7,ÁREA ASIGNADA,area_asignada,TEXTO,300,1,,,default,BAJA
+10.8,Anexo_10.8 NUMTELEFONOS,8,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+10.9,Anexo_10.9 armamento,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.9,Anexo_10.9 armamento,2,CLASIFICACIÓN,clasificacion,TEXTO,300,1,,,default,BAJA
+10.9,Anexo_10.9 armamento,3,ARTÍCULO,articulo,TEXTO,300,1,,,default,BAJA
+10.9,Anexo_10.9 armamento,4,NÚMERO DE INVENTARIO,numero_inventario,TEXTO,60,1,,,identificador,MEDIA
+10.9,Anexo_10.9 armamento,5,MARCA,marca,TEXTO,300,1,,,default,BAJA
+10.9,Anexo_10.9 armamento,6,MODELO,modelo,TEXTO,300,1,,,default,BAJA
+10.9,Anexo_10.9 armamento,7,CALIBRE,calibre,TEXTO,300,1,,,default,BAJA
+10.9,Anexo_10.9 armamento,8,MATRÍCULA / NÚMERO DE SERIE,matricula_numero_serie,TEXTO,60,1,,,identificador,MEDIA
+10.9,Anexo_10.9 armamento,9,NÚMERO DE REGISTRO O LICENCIA,numero_registro_licencia,TEXTO,60,1,,,identificador,MEDIA
+10.9,Anexo_10.9 armamento,10,FACTURA,factura,TEXTO,60,1,,,identificador,MEDIA
+10.9,Anexo_10.9 armamento,11,VALOR DE ADQUISICIÓN,valor_adquisicion,MONEDA,,1,,,monto,ALTA
+10.9,Anexo_10.9 armamento,12,ESTADO ACTUAL,estado_actual,TEXTO,300,1,,,default,BAJA
+10.9,Anexo_10.9 armamento,13,NOMBRE DEL RESGUARDANTE,nombre_resguardante,TEXTO,200,1,,,nombre,ALTA
+10.9,Anexo_10.9 armamento,14,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+10.10,anexo 10.10 FIMRAS,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.10,anexo 10.10 FIMRAS,2,DESCRIPCIÓN DEL TRÁMITE,descripcion_tramite,TEXTO,1000,1,,,texto_largo,ALTA
+10.10,anexo 10.10 FIMRAS,3,TIPO DE FIRMA,tipo_firma,CATALOGO,,1,TIPO_FIRMA,DIGITAL; AUTOGRÁFA,columnas_marcar_x,ALTA
+10.10,anexo 10.10 FIMRAS,4,PERSONA AUTORIZADA / NOMBRE,persona_autorizada_nombre,TEXTO,200,1,,,nombre,ALTA
+10.10,anexo 10.10 FIMRAS,5,PERSONA AUTORIZADA / CARGO,persona_autorizada_cargo,TEXTO,300,1,,,default,BAJA
+10.10,anexo 10.10 FIMRAS,6,PERSONA AUTORIZADA / UNIDAD ADMINISTRATIVA,persona_autorizada_unidad_administrativa,TEXTO,300,1,,,default,BAJA
+10.11,Anexo_10.11 EQUIPO TIC'S,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.11,Anexo_10.11 EQUIPO TIC'S,2,CLASIFICACIÓN,clasificacion,TEXTO,300,1,,,default,BAJA
+10.11,Anexo_10.11 EQUIPO TIC'S,3,ARTÍCULO,articulo,TEXTO,300,1,,,default,BAJA
+10.11,Anexo_10.11 EQUIPO TIC'S,4,N° DE INVENTARIO,n_inventario,TEXTO,60,1,,,identificador,MEDIA
+10.11,Anexo_10.11 EQUIPO TIC'S,5,MARCA,marca,TEXTO,300,1,,,default,BAJA
+10.11,Anexo_10.11 EQUIPO TIC'S,6,MODELO,modelo,TEXTO,300,1,,,default,BAJA
+10.11,Anexo_10.11 EQUIPO TIC'S,7,SERIE,serie,TEXTO,60,1,,,identificador,MEDIA
+10.11,Anexo_10.11 EQUIPO TIC'S,8,MATERIAL,material,TEXTO,300,1,,,default,BAJA
+10.11,Anexo_10.11 EQUIPO TIC'S,9,ESTADO FÍSICO,estado_fisico,CATALOGO,,1,ESTADO_FISICO,BUENO; REGULAR; MALO,columnas_marcar_x,ALTA
+10.11,Anexo_10.11 EQUIPO TIC'S,10,N° DE FACTURA,n_factura,TEXTO,60,1,,,identificador,MEDIA
+10.11,Anexo_10.11 EQUIPO TIC'S,11,VALOR DE ADQUISICIÓN,valor_adquisicion,MONEDA,,1,,,monto,ALTA
+10.11,Anexo_10.11 EQUIPO TIC'S,12,NOMBRE DEL RESGUARDANTE,nombre_resguardante,TEXTO,200,1,,,nombre,ALTA
+10.11,Anexo_10.11 EQUIPO TIC'S,13,LUGAR FÍSICO DONDE SE LOCALIZA EL BIEN,lugar_fisico_donde_localiza_bien,TEXTO,300,1,,,ubicacion,ALTA
+10.11,Anexo_10.11 EQUIPO TIC'S,14,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+10.12a,ANEXO_10.12a (COMERCIAL),1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.12a,ANEXO_10.12a (COMERCIAL),2,NOMBRE DEL SOFTWARE,nombre_software,TEXTO,200,1,,,nombre,ALTA
+10.12a,ANEXO_10.12a (COMERCIAL),3,VERSIÓN,version,TEXTO,300,1,,,default,BAJA
+10.12a,ANEXO_10.12a (COMERCIAL),4,FUNCIONES DEL SOFTWARE,funciones_software,TEXTO,1000,1,,,texto_largo,ALTA
+10.12a,ANEXO_10.12a (COMERCIAL),5,COMPAÑÍA QUE LO ELABORÓ,compania_lo_elaboro,TEXTO,300,1,,,default,BAJA
+10.12a,ANEXO_10.12a (COMERCIAL),6,NO. DE LICENCIAS,no_licencias,ENTERO,,1,,,conteo,ALTA
+10.12a,ANEXO_10.12a (COMERCIAL),7,NO. DE BASES DE DATOS,no_bases_datos,ENTERO,,1,,,conteo,ALTA
+10.12a,ANEXO_10.12a (COMERCIAL),8,RESPALDOS,respaldos,TEXTO,300,1,,,default,BAJA
+10.12a,ANEXO_10.12a (COMERCIAL),9,RUTA CÓDIGO FUENTE/BASE,ruta_codigo_fuente_base,TEXTO,60,1,,,identificador,MEDIA
+10.12a,ANEXO_10.12a (COMERCIAL),10,NO. DE INVENTARIO,no_inventario,TEXTO,60,1,,,identificador,MEDIA
+10.12a,ANEXO_10.12a (COMERCIAL),11,NOMBRE DEL RESPONSABLE,nombre_responsable,TEXTO,200,1,,,nombre,ALTA
+10.12a,ANEXO_10.12a (COMERCIAL),12,PUESTO,puesto,TEXTO,300,1,,,default,BAJA
+10.12a,ANEXO_10.12a (COMERCIAL),13,ADSCRIPCIÓN,adscripcion,TEXTO,300,1,,,default,BAJA
+10.12a,ANEXO_10.12a (COMERCIAL),14,DOCUMENTO SOPORTE (TÉCNICO/ GUIA/ MANUAL/ USUARIO),documento_soporte,TEXTO,300,1,,,default,BAJA
+10.12a,ANEXO_10.12a (COMERCIAL),15,REQUIERE LICENCIA,requiere_licencia,CATALOGO,,1,SI_NO_NA,NO; SÍ; NO APLICA,lista_desplegable,ALTA
+10.12a,ANEXO_10.12a (COMERCIAL),16,REQUIERE RENOVACIÓN,requiere_renovacion,CATALOGO,,1,SI_NO_NA,NO; SÍ; NO APLICA,lista_desplegable,ALTA
+10.12a,ANEXO_10.12a (COMERCIAL),17,RENOVACIÓN CON COSTO,renovacion_costo,CATALOGO,,1,SI_NO_NA,NO; SÍ; NO APLICA,lista_desplegable,ALTA
+10.12a,ANEXO_10.12a (COMERCIAL),18,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+10.12b,ANEXO_10.12b (PROPIO),1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.12b,ANEXO_10.12b (PROPIO),2,NOMBRE DEL SOFTWARE,nombre_software,TEXTO,200,1,,,nombre,ALTA
+10.12b,ANEXO_10.12b (PROPIO),3,VERSIÓN (EN SU CASO),version,TEXTO,300,1,,,default,BAJA
+10.12b,ANEXO_10.12b (PROPIO),4,FUNCIONES DEL SOFTWARE,funciones_software,TEXTO,1000,1,,,texto_largo,ALTA
+10.12b,ANEXO_10.12b (PROPIO),5,RESPONSABLE DE SU ELABORACIÓN O DESARROLLO,responsable_elaboracion_desarrollo,TEXTO,200,1,,,nombre,ALTA
+10.12b,ANEXO_10.12b (PROPIO),6,PLATAFORMA OPERATIVA REQUERIDA,plataforma_operativa_requerida,TEXTO,300,1,,,default,BAJA
+10.12b,ANEXO_10.12b (PROPIO),7,DOCUMENTO SOPORTE (TÉCNICO/ GUIA/ MANUAL/ USUARIO),documento_soporte,TEXTO,300,1,,,default,BAJA
+10.12b,ANEXO_10.12b (PROPIO),8,PERSONAL CON ACCESO / NOMBRE,personal_acceso_nombre,TEXTO,200,1,,,nombre,ALTA
+10.12b,ANEXO_10.12b (PROPIO),9,PERSONAL CON ACCESO / PUESTO,personal_acceso_puesto,TEXTO,300,1,,,default,BAJA
+10.12b,ANEXO_10.12b (PROPIO),10,PERSONAL CON ACCESO / ÁREA,personal_acceso_area,TEXTO,300,1,,,default,BAJA
+10.12b,ANEXO_10.12b (PROPIO),11,NO. DE BASES DE DATOS,no_bases_datos,ENTERO,,1,,,conteo,ALTA
+10.12b,ANEXO_10.12b (PROPIO),12,RESPALDOS,respaldos,TEXTO,300,1,,,default,BAJA
+10.12b,ANEXO_10.12b (PROPIO),13,RUTA CÓDIGO FUENTE/BASE,ruta_codigo_fuente_base,TEXTO,60,1,,,identificador,MEDIA
+10.12b,ANEXO_10.12b (PROPIO),14,NO. DE INVENTARIO,no_inventario,TEXTO,60,1,,,identificador,MEDIA
+10.12b,ANEXO_10.12b (PROPIO),15,NOMBRE DEL RESPONSABLE,nombre_responsable,TEXTO,200,1,,,nombre,ALTA
+10.12b,ANEXO_10.12b (PROPIO),16,PUESTO,puesto,TEXTO,300,1,,,default,BAJA
+10.12b,ANEXO_10.12b (PROPIO),17,ADSCRIPCIÓN,adscripcion,TEXTO,300,1,,,default,BAJA
+10.12b,ANEXO_10.12b (PROPIO),18,REQUIERE LICENCIA,requiere_licencia,CATALOGO,,1,SI_NO_NA,NO; SÍ; NO APLICA,lista_desplegable,ALTA
+10.12b,ANEXO_10.12b (PROPIO),19,REQUIERE RENOVACIÓN,requiere_renovacion,CATALOGO,,1,SI_NO_NA,NO; SÍ; NO APLICA,lista_desplegable,ALTA
+10.12b,ANEXO_10.12b (PROPIO),20,RENOVACIÓN CON COSTO,renovacion_costo,CATALOGO,,1,SI_NO_NA,NO; SÍ; NO APLICA,lista_desplegable,ALTA
+10.13,Anexo_10.13 COLECIONES ARTE,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.13,Anexo_10.13 COLECIONES ARTE,2,NÚMERO DE INVENTARIO,numero_inventario,TEXTO,60,1,,,identificador,MEDIA
+10.13,Anexo_10.13 COLECIONES ARTE,3,DESCRIPCIÓN,descripcion,TEXTO,1000,1,,,texto_largo,ALTA
+10.13,Anexo_10.13 COLECIONES ARTE,4,TIPO DE BIEN,tipo_bien,TEXTO,300,1,,,default,BAJA
+10.13,Anexo_10.13 COLECIONES ARTE,5,NÚMERO DE FACTURA,numero_factura,TEXTO,60,1,,,identificador,MEDIA
+10.13,Anexo_10.13 COLECIONES ARTE,6,VALOR EN LIBROS (COSTO),valor_libros,MONEDA,,1,,,monto,ALTA
+10.13,Anexo_10.13 COLECIONES ARTE,7,VALOR COMERCIAL (COSTO),valor_comercial,MONEDA,,1,,,monto,ALTA
+10.13,Anexo_10.13 COLECIONES ARTE,8,NOMBRE DEL RESGUARDANTE,nombre_resguardante,TEXTO,200,1,,,nombre,ALTA
+10.13,Anexo_10.13 COLECIONES ARTE,9,UBICACIÓN FÍSICA DEL OBJETO,ubicacion_fisica_objeto,TEXTO,1000,1,,,texto_largo,ALTA
+10.14,Anexo_10.14 MEDICO,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.14,Anexo_10.14 MEDICO,2,NÚMERO DE INVENTARIO,numero_inventario,TEXTO,60,1,,,identificador,MEDIA
+10.14,Anexo_10.14 MEDICO,3,DESCRIPCIÓN,descripcion,TEXTO,1000,1,,,texto_largo,ALTA
+10.14,Anexo_10.14 MEDICO,4,MARCA,marca,TEXTO,300,1,,,default,BAJA
+10.14,Anexo_10.14 MEDICO,5,MODELO,modelo,TEXTO,300,1,,,default,BAJA
+10.14,Anexo_10.14 MEDICO,6,NO. DE SERIE,no_serie,TEXTO,60,1,,,identificador,MEDIA
+10.14,Anexo_10.14 MEDICO,7,COLOR,color,TEXTO,300,1,,,default,BAJA
+10.14,Anexo_10.14 MEDICO,8,ESTADO FÍSICO,estado_fisico,CATALOGO,,1,ESTADO_FISICO,BUENO; REGULAR; MALO,columnas_marcar_x,ALTA
+10.14,Anexo_10.14 MEDICO,9,NÚMERO DE FACTURA,numero_factura,TEXTO,60,1,,,identificador,MEDIA
+10.14,Anexo_10.14 MEDICO,10,NOMBRE DEL RESGUARDANTE,nombre_resguardante,TEXTO,200,1,,,nombre,ALTA
+10.14,Anexo_10.14 MEDICO,11,UBICACIÓN FÍSICA DEL BIEN,ubicacion_fisica_bien,TEXTO,300,1,,,ubicacion,ALTA
+10.14,Anexo_10.14 MEDICO,12,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+10.15,Anexo_10.15 MAQUINARIA,1,NÚM.,num,ENTERO,,1,,,consecutivo,BAJA
+10.15,Anexo_10.15 MAQUINARIA,2,NÚMERO DE INVENTARIO,numero_inventario,TEXTO,60,1,,,identificador,MEDIA
+10.15,Anexo_10.15 MAQUINARIA,3,DESCRIPCIÓN,descripcion,TEXTO,1000,1,,,texto_largo,ALTA
+10.15,Anexo_10.15 MAQUINARIA,4,MARCA,marca,TEXTO,300,1,,,default,BAJA
+10.15,Anexo_10.15 MAQUINARIA,5,MODELO,modelo,TEXTO,300,1,,,default,BAJA
+10.15,Anexo_10.15 MAQUINARIA,6,NO. DE SERIE,no_serie,TEXTO,60,1,,,identificador,MEDIA
+10.15,Anexo_10.15 MAQUINARIA,7,COLOR,color,TEXTO,300,1,,,default,BAJA
+10.15,Anexo_10.15 MAQUINARIA,8,ESTADO FÍSICO,estado_fisico,CATALOGO,,1,ESTADO_FISICO,BUENO; REGULAR; MALO,columnas_marcar_x,ALTA
+10.15,Anexo_10.15 MAQUINARIA,9,ESTADO FÍSICO,estado_fisico_2,TEXTO,300,1,,,default,BAJA
+10.15,Anexo_10.15 MAQUINARIA,10,NÚMERO DE FACTURA,numero_factura,TEXTO,60,1,,,identificador,MEDIA
+10.15,Anexo_10.15 MAQUINARIA,11,NOMBRE DEL RESGUARDANTE,nombre_resguardante,TEXTO,200,1,,,nombre,ALTA
+10.16,Anexo_10.16 PARQUE VEHICULAR,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.16,Anexo_10.16 PARQUE VEHICULAR,2,NÚMERO DE INVENTARIO,numero_inventario,TEXTO,60,1,,,identificador,MEDIA
+10.16,Anexo_10.16 PARQUE VEHICULAR,3,DESCRIPCIÓN,descripcion,TEXTO,1000,1,,,texto_largo,ALTA
+10.16,Anexo_10.16 PARQUE VEHICULAR,4,MARCA,marca,TEXTO,300,1,,,default,BAJA
+10.16,Anexo_10.16 PARQUE VEHICULAR,5,MODELO,modelo,TEXTO,300,1,,,default,BAJA
+10.16,Anexo_10.16 PARQUE VEHICULAR,6,NO. DE SERIE / NIV-VIN,no_serie_niv_vin,TEXTO,300,1,,,default,BAJA
+10.16,Anexo_10.16 PARQUE VEHICULAR,7,COLOR,color,TEXTO,300,1,,,default,BAJA
+10.16,Anexo_10.16 PARQUE VEHICULAR,8,ESTADO FÍSICO,estado_fisico,CATALOGO,,1,ESTADO_FISICO_10_16,EXCELENTE; BUENO; REGULAR; MALO; SINIESTRADO; INSERVIBLE; OTRO (OBSERVACIONES),lista_desplegable,ALTA
+10.16,Anexo_10.16 PARQUE VEHICULAR,9,NÚMERO DE FACTURA,numero_factura,TEXTO,60,1,,,identificador,MEDIA
+10.16,Anexo_10.16 PARQUE VEHICULAR,10,CONTROL VEHICULAR AL CORRIENTE 2024,control_vehicular_corriente_2024,TEXTO,300,1,,,default,BAJA
+10.16,Anexo_10.16 PARQUE VEHICULAR,11,VERIFICACIÓN VIGENTE AL 2024,verificacion_vigente_2024,TEXTO,300,1,,,default,BAJA
+10.16,Anexo_10.16 PARQUE VEHICULAR,12,POLIZA DE SEGURO ACTUALIZADA 2024,poliza_seguro_actualizada_2024,TEXTO,60,1,,,identificador,MEDIA
+10.16,Anexo_10.16 PARQUE VEHICULAR,13,FOTOMULTAS,fotomultas,TEXTO,300,1,,,default,BAJA
+10.16,Anexo_10.16 PARQUE VEHICULAR,14,SINIESTRO/ ACCIDENTE/ PÉRDIDA/ ROBO,siniestro_accidente_perdida_robo,TEXTO,300,1,,,default,BAJA
+10.16,Anexo_10.16 PARQUE VEHICULAR,15,DIAGNÓSTICO,diagnostico,TEXTO,300,1,,,default,BAJA
+10.16,Anexo_10.16 PARQUE VEHICULAR,16,NOMBRE DEL RESGUARDANTE,nombre_resguardante,TEXTO,200,1,,,nombre,ALTA
+10.16,Anexo_10.16 PARQUE VEHICULAR,17,LLAVES Y DUPLICADO,llaves_duplicado,CATALOGO,,1,LLAVES_DUPLICADO,UN JUEGO; ORIGINAL Y DUPLICADO; SIN LLAVES,lista_desplegable,ALTA
+10.16,Anexo_10.16 PARQUE VEHICULAR,18,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+10.17,Anexo 10.17,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+10.17,Anexo 10.17,2,NÚMERO DE INVENTARIO,numero_inventario,TEXTO,60,1,,,identificador,MEDIA
+10.17,Anexo 10.17,3,CÓDIGO DE LA RELACIÓN DE BIENES QUE COMPONE EL PATRIMONIO,codigo_relacion_bienes_compone_patrimonio,TEXTO,60,1,,,identificador,MEDIA
+10.17,Anexo 10.17,4,CONCEPTO,concepto,TEXTO,1000,1,,,texto_largo,ALTA
+10.17,Anexo 10.17,5,DECRIPCIÓN/CARACTERÍSTICA/COLOR INFORMACIÓN QUE PERMITA IDENTIFICARLO,decripcion_caracteristica_color_informacion_permita_identifi,TEXTO,300,1,,,default,BAJA
+10.17,Anexo 10.17,6,ESTADO FÍSICO,estado_fisico,CATALOGO,,1,ESTADO_FISICO,BUENO; REGULAR; MALO,columnas_marcar_x,ALTA
+10.17,Anexo 10.17,7,LUGAR FÍSICO DONDE SE LOCALIZA ESTE BIEN,lugar_fisico_donde_localiza_este_bien,TEXTO,300,1,,,ubicacion,ALTA
+10.17,Anexo 10.17,8,NOMBRE DEL RESGUARDANTE,nombre_resguardante,TEXTO,200,1,,,nombre,ALTA
+10.17,Anexo 10.17,9,OBSERVACIÓN,observacion,TEXTO,1000,0,,,texto_largo,ALTA
+11.1a,Anexo 11.1 (a),1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+11.1a,Anexo 11.1 (a),2,TIPO O CLASIFICACIÓN,tipo_clasificacion,TEXTO,300,1,,,default,BAJA
+11.1a,Anexo 11.1 (a),3,DESCRIPCIÓN,descripcion,TEXTO,1000,1,,,texto_largo,ALTA
+11.1a,Anexo 11.1 (a),4,ÁREA,area,TEXTO,300,1,,,default,BAJA
+11.1a,Anexo 11.1 (a),5,LUGAR FÍSICO,lugar_fisico,TEXTO,300,1,,,ubicacion,ALTA
+11.1a,Anexo 11.1 (a),6,CANTIDAD DE DOCUMENTOS,cantidad_documentos,ENTERO,,1,,,conteo,ALTA
+11.1a,Anexo 11.1 (a),7,NOMBRE DEL RESGUARDANTE,nombre_resguardante,TEXTO,200,1,,,nombre,ALTA
+11.1b,Anexo 11.1 (b),1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+11.1b,Anexo 11.1 (b),2,TIPO O CLASIFICACIÓN,tipo_clasificacion,TEXTO,300,1,,,default,BAJA
+11.1b,Anexo 11.1 (b),3,DESCRIPCIÓN,descripcion,TEXTO,1000,1,,,texto_largo,ALTA
+11.1b,Anexo 11.1 (b),4,ÁREA,area,TEXTO,300,1,,,default,BAJA
+11.1b,Anexo 11.1 (b),5,LUGAR FÍSICO,lugar_fisico,TEXTO,300,1,,,ubicacion,ALTA
+11.1b,Anexo 11.1 (b),6,CANTIDAD DE DOCUMENTOS,cantidad_documentos,ENTERO,,1,,,conteo,ALTA
+11.1b,Anexo 11.1 (b),7,NOMBRE DEL RESGUARDANTE,nombre_resguardante,TEXTO,200,1,,,nombre,ALTA
+11.1c,Anexo 11.1 (c),1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+11.1c,Anexo 11.1 (c),2,TIPO O CLASIFICACIÓN,tipo_clasificacion,TEXTO,300,1,,,default,BAJA
+11.1c,Anexo 11.1 (c),3,DESCRIPCIÓN,descripcion,TEXTO,1000,1,,,texto_largo,ALTA
+11.1c,Anexo 11.1 (c),4,ÁREA,area,TEXTO,300,1,,,default,BAJA
+11.1c,Anexo 11.1 (c),5,LUGAR FÍSICO,lugar_fisico,TEXTO,300,1,,,ubicacion,ALTA
+11.1c,Anexo 11.1 (c),6,CANTIDAD DE DOCUMENTOS,cantidad_documentos,ENTERO,,1,,,conteo,ALTA
+11.1c,Anexo 11.1 (c),7,NOMBRE DEL RESGUARDANTE,nombre_resguardante,TEXTO,200,1,,,nombre,ALTA
+11.2,Anexo 11.2,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+11.2,Anexo 11.2,2,ASUNTO,asunto,TEXTO,1000,1,,,texto_largo,ALTA
+11.2,Anexo 11.2,3,DESCRIPCIÓN DETALLADA DEL ASUNTO,descripcion_detallada_asunto,TEXTO,1000,1,,,texto_largo,ALTA
+11.2,Anexo 11.2,4,NOMBRE DEL RESPONSABLE DE ATENCIÓN Y SEGUIMIENTO,nombre_responsable_atencion_seguimiento,TEXTO,200,1,,,nombre,ALTA
+11.2,Anexo 11.2,5,PUESTO/CARGO,puesto_cargo,TEXTO,300,1,,,default,BAJA
+11.2,Anexo 11.2,6,PROCESO / NÚMERO DE EXPEDIENTE O DE IDENTIFICACIÓN,proceso_numero_expediente_identificacion,TEXTO,60,1,,,identificador,MEDIA
+11.2,Anexo 11.2,7,PROCESO / DESCRIPCIÓN DEL ÚLTIMO TRÁMITE,proceso_descripcion_ultimo_tramite,TEXTO,1000,1,,,texto_largo,ALTA
+11.2,Anexo 11.2,8,PROCESO / AUTORIDAD O UNIDAD ADMINISTRATIVA QUE CONOCE DEL ASUNTO,proceso_autoridad_unidad_administrativa_conoce_asunto,TEXTO,1000,1,,,texto_largo,ALTA
+11.2,Anexo 11.2,9,PROCESO / ÚLTIMA FECHA DE ACTUACIÓN,proceso_ultima_fecha_actuacion,FECHA,,1,,,fecha,ALTA
+11.2,Anexo 11.2,10,PROCESO / FECHA DE VENCIMIENTO,proceso_fecha_vencimiento,FECHA,,1,,,fecha,ALTA
+11.2,Anexo 11.2,11,PROCESO / DESCRIPCIÓN DE LA ÚLTIMA ACTUALIZACIÓN,proceso_descripcion_ultima_actualizacion,TEXTO,1000,1,,,texto_largo,ALTA
+11.2,Anexo 11.2,12,PRIORIDAD DE ATENCIÓN,prioridad_atencion,CATALOGO,,1,PRIORIDAD_ATENCION,NORMAL; SEGUIMIENTO; ATENCIÓN INMEDIATA; CONOCIMIENTO; EVALUACIÓN; DECISIÓN; URGENTE; OTRO,lista_desplegable,ALTA
+11.2,Anexo 11.2,13,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+11.2,Anexo 11.2,14,IMPORTE,importe,MONEDA,,1,,,monto,ALTA
+11.3,Anexo_11.3 CORRESPONDENCIA,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+11.3,Anexo_11.3 CORRESPONDENCIA,2,"NÚMERO DEL DOCUMENTO (OFICIO, MEMORANDO, CIRCULAR, OTRO)",numero_documento,TEXTO,60,1,,,identificador,MEDIA
+11.3,Anexo_11.3 CORRESPONDENCIA,3,DESCRIPCIÓN,descripcion,TEXTO,1000,1,,,texto_largo,ALTA
+11.3,Anexo_11.3 CORRESPONDENCIA,4,"PROCESO / EXPEDIENTE, CARPETA, LEGAJO, OTROS",proceso_expediente_carpeta_legajo_otros,TEXTO,60,1,,,identificador,MEDIA
+11.3,Anexo_11.3 CORRESPONDENCIA,5,PROCESO / DESCRIPCIÓN DEL ÚLTIMO TRÁMITE,proceso_descripcion_ultimo_tramite,TEXTO,1000,1,,,texto_largo,ALTA
+11.3,Anexo_11.3 CORRESPONDENCIA,6,PROCESO / FECHA DEL ÚLTIMO TRÁMITE,proceso_fecha_ultimo_tramite,FECHA,,1,,,fecha,ALTA
+11.3,Anexo_11.3 CORRESPONDENCIA,7,NOMBRE DEL RESPONSABLE DE ATENCIÓN,nombre_responsable_atencion,TEXTO,200,1,,,nombre,ALTA
+11.3,Anexo_11.3 CORRESPONDENCIA,8,OBSERVACIONES O COMENTARIOS,observaciones_comentarios,TEXTO,1000,0,,,texto_largo,ALTA
+11.4,Anexo_11.4 publicaciones,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+11.4,Anexo_11.4 publicaciones,2,TIPO,tipo,TEXTO,300,1,,,default,BAJA
+11.4,Anexo_11.4 publicaciones,3,TÍTULO,titulo,TEXTO,300,1,,,default,BAJA
+11.4,Anexo_11.4 publicaciones,4,AUTOR(ES),autor,TEXTO,300,1,,,default,BAJA
+11.4,Anexo_11.4 publicaciones,5,EDITORIAL,editorial,TEXTO,300,1,,,default,BAJA
+11.4,Anexo_11.4 publicaciones,6,OBSERVACIONES O COMENTARIOS,observaciones_comentarios,TEXTO,1000,0,,,texto_largo,ALTA
+11.5,Anexo 11.5,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+11.5,Anexo 11.5,2,CÓDIFICACIÓN O CLAVE DE REGISTRO,codificacion_clave_registro,TEXTO,60,1,,,identificador,MEDIA
+11.5,Anexo 11.5,3,NOMBRE DEL DOCUMENTO,nombre_documento,TEXTO,200,1,,,nombre,ALTA
+11.5,Anexo 11.5,4,NOMBRE DEL RESPONSABLE,nombre_responsable,TEXTO,200,1,,,nombre,ALTA
+11.5,Anexo 11.5,5,ÁREA,area,TEXTO,300,1,,,default,BAJA
+11.5,Anexo 11.5,6,UBICACIÓN FISICA DEL DOCUMENTO O INFORMACIÓN,ubicacion_fisica_documento_informacion,TEXTO,300,1,,,ubicacion,ALTA
+11.6,anexo_11.6 JURIDICO TRAMITE,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+11.6,anexo_11.6 JURIDICO TRAMITE,2,DESCRIPCIÓN DEL ASUNTO,descripcion_asunto,TEXTO,1000,1,,,texto_largo,ALTA
+11.6,anexo_11.6 JURIDICO TRAMITE,3,"TIPO DE ASUNTOS (CIVIL, PENAL, ADMINISTRATIVO, LABORAL, CONSTITUCIONAL, ENTRE OTROS)",tipo_asuntos,TEXTO,1000,1,,,texto_largo,ALTA
+11.6,anexo_11.6 JURIDICO TRAMITE,4,ÚLTIMA FECHA DE ACTUACIÓN O TRÁMITE,ultima_fecha_actuacion_tramite,FECHA,,1,,,fecha,ALTA
+11.6,anexo_11.6 JURIDICO TRAMITE,5,ESTADO QUE GUARDA (A LA FECHA),estado_guarda,FECHA,,1,,,fecha,ALTA
+11.6,anexo_11.6 JURIDICO TRAMITE,6,"RESPONSABLE DE SU ATENCIÓN, SEGUIMIENTO Y TRÁMITE / NOMBRE",responsable_atencion_seguimiento_tramite_nombre,TEXTO,200,1,,,nombre,ALTA
+11.6,anexo_11.6 JURIDICO TRAMITE,7,"RESPONSABLE DE SU ATENCIÓN, SEGUIMIENTO Y TRÁMITE / PUESTO/CARGO",responsable_atencion_seguimiento_tramite_puesto_cargo,TEXTO,300,1,,,default,BAJA
+11.6,anexo_11.6 JURIDICO TRAMITE,8,"RESPONSABLE DE SU ATENCIÓN, SEGUIMIENTO Y TRÁMITE / UNIDAD ADMINISTRATIVA",responsable_atencion_seguimiento_tramite_unidad_administrati,TEXTO,300,1,,,default,BAJA
+11.6,anexo_11.6 JURIDICO TRAMITE,9,UBICACIÓN FÍSICA DE LA INFORMACIÓN O DOCUMENTACIÓN,ubicacion_fisica_informacion_documentacion,TEXTO,300,1,,,ubicacion,ALTA
+11.6,anexo_11.6 JURIDICO TRAMITE,10,INFORMACIÓN RELEVANTE POR INFORMAR,informacion_relevante_informar,TEXTO,300,1,,,default,BAJA
+11.6,anexo_11.6 JURIDICO TRAMITE,11,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
+12.1,Anexo 12.1,1,Descripción del requerimiento,descripcion_requerimiento,TEXTO,1000,1,,,texto_largo,ALTA
+12.1,Anexo 12.1,2,FOLIO,folio,TEXTO,60,1,,,identificador,MEDIA
+12.1,Anexo 12.1,3,MONTO,monto,MONEDA,,1,,,monto,ALTA
+12.1,Anexo 12.1,4,FOLIO,folio_2,TEXTO,60,1,,,identificador,MEDIA
+12.1,Anexo 12.1,5,MONTO,monto_2,MONEDA,,1,,,monto,ALTA
+12.1,Anexo 12.1,6,FOLIO,folio_3,TEXTO,60,1,,,identificador,MEDIA
+12.1,Anexo 12.1,7,MONTO,monto_3,MONEDA,,1,,,monto,ALTA
+12.1,Anexo 12.1,8,FOLIO,folio_4,TEXTO,60,1,,,identificador,MEDIA
+12.1,Anexo 12.1,9,MONTO,monto_4,MONEDA,,1,,,monto,ALTA
+12.2,Anexo 12.2,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+12.2,Anexo 12.2,2,NOMBRE DEL PADRÓN,nombre_padron,TEXTO,200,1,,,nombre,ALTA
+12.2,Anexo 12.2,3,EXISTE,existe,CATALOGO,,1,SI_NO,SÍ; NO,columnas_marcar_x,ALTA
+12.2,Anexo 12.2,4,NOMBRE DE LA PERSONA RESPONSABLE,nombre_persona_responsable,TEXTO,200,1,,,nombre,ALTA
+12.2,Anexo 12.2,5,TIPO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,tipo_dispositivos_almacenamiento_digital,TEXTO,300,1,,,default,BAJA
+12.2,Anexo 12.2,6,NÚMERO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,numero_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+12.2,Anexo 12.2,7,UBICACIÓN FÍSICA DE LA INFORMACIÓN Y DOCUMENTACIÓN SOPORTE,ubicacion_fisica_informacion_documentacion_soporte,TEXTO,300,1,,,ubicacion,ALTA
+13.1,Anexo 13.1,1,ESTADOS FINANCIEROS (MENSUAL),estados_financieros,TEXTO,300,1,,,default,BAJA
+13.1,Anexo 13.1,2,FOLIO RECIBO ASE,folio_recibo_ase,TEXTO,60,1,,,identificador,MEDIA
+13.1,Anexo 13.1,3,NÚMERO DE LEGAJOS,numero_legajos,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,4,TIPO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,tipo_dispositivos_almacenamiento_digital,TEXTO,300,1,,,default,BAJA
+13.1,Anexo 13.1,5,CANTIDAD DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,cantidad_dispositivos_almacenamiento_digital,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,6,FOLIO RECIBO ASE,folio_recibo_ase_2,TEXTO,60,1,,,identificador,MEDIA
+13.1,Anexo 13.1,7,NÚMERO DE LEGAJOS,numero_legajos_2,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,8,TIPO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,tipo_dispositivos_almacenamiento_digital_2,TEXTO,300,1,,,default,BAJA
+13.1,Anexo 13.1,9,CANTIDAD DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,cantidad_dispositivos_almacenamiento_digital_2,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,10,FOLIO RECIBO ASE,folio_recibo_ase_3,TEXTO,60,1,,,identificador,MEDIA
+13.1,Anexo 13.1,11,NÚMERO DE LEGAJOS,numero_legajos_3,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,12,TIPO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,tipo_dispositivos_almacenamiento_digital_3,TEXTO,300,1,,,default,BAJA
+13.1,Anexo 13.1,13,CANTIDAD DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,cantidad_dispositivos_almacenamiento_digital_3,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,14,FOLIO RECIBO ASE,folio_recibo_ase_4,TEXTO,60,1,,,identificador,MEDIA
+13.1,Anexo 13.1,15,NÚMERO DE LEGAJOS,numero_legajos_4,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,16,TIPO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,tipo_dispositivos_almacenamiento_digital_4,TEXTO,300,1,,,default,BAJA
+13.1,Anexo 13.1,17,CANTIDAD DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,cantidad_dispositivos_almacenamiento_digital_4,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,18,FOLIO RECIBO ASE,folio_recibo_ase_5,TEXTO,60,1,,,identificador,MEDIA
+13.1,Anexo 13.1,19,NÚMERO DE LEGAJOS,numero_legajos_5,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,20,TIPO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,tipo_dispositivos_almacenamiento_digital_5,TEXTO,300,1,,,default,BAJA
+13.1,Anexo 13.1,21,CANTIDAD DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,cantidad_dispositivos_almacenamiento_digital_5,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,22,FOLIO RECIBO ASE,folio_recibo_ase_6,TEXTO,60,1,,,identificador,MEDIA
+13.1,Anexo 13.1,23,NÚMERO DE LEGAJOS,numero_legajos_6,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,24,TIPO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,tipo_dispositivos_almacenamiento_digital_6,TEXTO,300,1,,,default,BAJA
+13.1,Anexo 13.1,25,CANTIDAD DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,cantidad_dispositivos_almacenamiento_digital_6,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,26,FOLIO RECIBO ASE,folio_recibo_ase_7,TEXTO,60,1,,,identificador,MEDIA
+13.1,Anexo 13.1,27,NÚMERO DE LEGAJOS,numero_legajos_7,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,28,TIPO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,tipo_dispositivos_almacenamiento_digital_7,TEXTO,300,1,,,default,BAJA
+13.1,Anexo 13.1,29,CANTIDAD DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,cantidad_dispositivos_almacenamiento_digital_7,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,30,FOLIO RECIBO ASE,folio_recibo_ase_8,TEXTO,60,1,,,identificador,MEDIA
+13.1,Anexo 13.1,31,NÚMERO DE LEGAJOS,numero_legajos_8,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,32,TIPO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,tipo_dispositivos_almacenamiento_digital_8,TEXTO,300,1,,,default,BAJA
+13.1,Anexo 13.1,33,CANTIDAD DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,cantidad_dispositivos_almacenamiento_digital_8,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,34,FOLIO RECIBO ASE,folio_recibo_ase_9,TEXTO,60,1,,,identificador,MEDIA
+13.1,Anexo 13.1,35,NÚMERO DE LEGAJOS,numero_legajos_9,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,36,TIPO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,tipo_dispositivos_almacenamiento_digital_9,TEXTO,300,1,,,default,BAJA
+13.1,Anexo 13.1,37,CANTIDAD DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,cantidad_dispositivos_almacenamiento_digital_9,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,38,FOLIO RECIBO ASE,folio_recibo_ase_10,TEXTO,60,1,,,identificador,MEDIA
+13.1,Anexo 13.1,39,NÚMERO DE LEGAJOS,numero_legajos_10,ENTERO,,1,,,conteo,ALTA
+13.1,Anexo 13.1,40,TIPO DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,tipo_dispositivos_almacenamiento_digital_10,TEXTO,300,1,,,default,BAJA
+13.1,Anexo 13.1,41,CANTIDAD DE DISPOSITIVOS DE ALMACENAMIENTO DIGITAL,cantidad_dispositivos_almacenamiento_digital_10,ENTERO,,1,,,conteo,ALTA
+13.2,Anexo 13.2,1,AÑO,ano,TEXTO,300,1,,,default,BAJA
+13.2,Anexo 13.2,2,INFORMES Y DICTAMEN / PRIMERO,informes_dictamen_primero,TEXTO,300,1,,,default,BAJA
+13.2,Anexo 13.2,3,INFORMES Y DICTAMEN / SEGUNDO,informes_dictamen_segundo,TEXTO,300,1,,,default,BAJA
+13.2,Anexo 13.2,4,INFORMES Y DICTAMEN / TERCERO,informes_dictamen_tercero,TEXTO,300,1,,,default,BAJA
+13.2,Anexo 13.2,5,INFORMES Y DICTAMEN / FINAL CON DICTAMEN,informes_dictamen_final_dictamen,TEXTO,300,1,,,default,BAJA
+13.2,Anexo 13.2,6,UBICACIÓN FÍSICA DONDE SE ENCUENTRA LA DOCUMENTACIÓN E INFORMACIÓN,ubicacion_fisica_donde_encuentra_documentacion_e_informacion,TEXTO,300,1,,,ubicacion,ALTA
+13.3,Anexo_13.3 AUDITORIAS,1,FOLIO RECIBO ASE,folio_recibo_ase,TEXTO,60,1,,,identificador,MEDIA
+13.3,Anexo_13.3 AUDITORIAS,2,LEGAJOS,legajos,ENTERO,,1,,,conteo,ALTA
+13.3,Anexo_13.3 AUDITORIAS,3,MEDIOS MAGNÉTICOS,medios_magneticos,TEXTO,300,1,,,default,BAJA
+13.3,Anexo_13.3 AUDITORIAS,4,FOLIO RECIBO ASE,folio_recibo_ase_2,TEXTO,60,1,,,identificador,MEDIA
+13.3,Anexo_13.3 AUDITORIAS,5,LEGAJOS,legajos_2,ENTERO,,1,,,conteo,ALTA
+13.3,Anexo_13.3 AUDITORIAS,6,MEDIOS MAGNÉTICOS,medios_magneticos_2,TEXTO,300,1,,,default,BAJA
+13.3,Anexo_13.3 AUDITORIAS,7,FOLIO RECIBO ASE,folio_recibo_ase_3,TEXTO,60,1,,,identificador,MEDIA
+13.3,Anexo_13.3 AUDITORIAS,8,LEGAJOS,legajos_3,ENTERO,,1,,,conteo,ALTA
+13.3,Anexo_13.3 AUDITORIAS,9,MEDIOS MAGNÉTICOS,medios_magneticos_3,TEXTO,300,1,,,default,BAJA
+13.3,Anexo_13.3 AUDITORIAS,10,FOLIO RECIBO ASE,folio_recibo_ase_4,TEXTO,60,1,,,identificador,MEDIA
+13.3,Anexo_13.3 AUDITORIAS,11,LEGAJOS,legajos_4,ENTERO,,1,,,conteo,ALTA
+13.3,Anexo_13.3 AUDITORIAS,12,MEDIOS MAGNÉTICOS,medios_magneticos_4,TEXTO,300,1,,,default,BAJA
+13.3,Anexo_13.3 AUDITORIAS,13,LEGAJOS,legajos_5,ENTERO,,1,,,conteo,ALTA
+13.3,Anexo_13.3 AUDITORIAS,14,MEDIOS MAGNÉTICOS,medios_magneticos_5,TEXTO,300,1,,,default,BAJA
+13.4,Anexo_13.4 formatos,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+13.4,Anexo_13.4 formatos,2,TIPO DE DOCUMENTO,tipo_documento,CATALOGO,,1,TIPO_DOCUMENTO_13_4,INTERNO; EXTERNO,columnas_marcar_x,ALTA
+13.4,Anexo_13.4 formatos,3,CODIFICACIÓN,codificacion,TEXTO,60,1,,,identificador,MEDIA
+13.4,Anexo_13.4 formatos,4,NOMBRE,nombre,TEXTO,200,1,,,nombre,ALTA
+13.4,Anexo_13.4 formatos,5,DESCRIPCIÓN,descripcion,TEXTO,1000,1,,,texto_largo,ALTA
+13.5,anexo 13.5 TRANS PENDIENTE,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+13.5,anexo 13.5 TRANS PENDIENTE,2,NÚMERO O FOLIO IDENTIFICADOR DE SOLICITUD DE TRANSPARENCIA,numero_folio_identificador_solicitud_transparencia,TEXTO,60,1,,,identificador,MEDIA
+13.5,anexo 13.5 TRANS PENDIENTE,3,DESCRIPCIÓN DE LA INFORMACIÓN SOLICITADA,descripcion_informacion_solicitada,TEXTO,1000,1,,,texto_largo,ALTA
+13.5,anexo 13.5 TRANS PENDIENTE,4,MEDIO A TRAVÉS DEL CUAL SE REALIZA LA SOLICITUD,medio_traves_cual_realiza_solicitud,TEXTO,300,1,,,default,BAJA
+13.5,anexo 13.5 TRANS PENDIENTE,5,NOMBRE DE LA PERSONA RESPONSABLE DE TRANSPARENCIA,nombre_persona_responsable_transparencia,TEXTO,200,1,,,nombre,ALTA
+13.5,anexo 13.5 TRANS PENDIENTE,6,RESPONSABLE DE SU ATENCIÓN / NOMBRE,responsable_atencion_nombre,TEXTO,200,1,,,nombre,ALTA
+13.5,anexo 13.5 TRANS PENDIENTE,7,RESPONSABLE DE SU ATENCIÓN / PUESTO/CARGO,responsable_atencion_puesto_cargo,TEXTO,300,1,,,default,BAJA
+13.5,anexo 13.5 TRANS PENDIENTE,8,RESPONSABLE DE SU ATENCIÓN / UNIDAD ADMINISTRATIVA,responsable_atencion_unidad_administrativa,TEXTO,300,1,,,default,BAJA
+13.6,Anexo 13.6,1,NÚMERO,numero,ENTERO,,1,,,consecutivo,BAJA
+13.6,Anexo 13.6,2,ASUNTO,asunto,TEXTO,1000,1,,,texto_largo,ALTA
+13.6,Anexo 13.6,3,(A) DESCRIPCIÓN,descripcion,TEXTO,1000,1,,,texto_largo,ALTA
+13.6,Anexo 13.6,4,"DOCUMENTO QUE AVALA SU CUMPLIMIENTO / EXPEDIENTE, CARPETA, LEGAJO, OTROS",documento_avala_cumplimiento_expediente_carpeta_legajo_otros,TEXTO,60,1,,,identificador,MEDIA
+13.6,Anexo 13.6,5,DOCUMENTO QUE AVALA SU CUMPLIMIENTO / NOMBRE DEL DOCUMENTO,documento_avala_cumplimiento_nombre_documento,TEXTO,200,1,,,nombre,ALTA
+13.6,Anexo 13.6,6,DOCUMENTO QUE AVALA SU CUMPLIMIENTO / DESCRIPCIÓN DEL DOCUMENTO,documento_avala_cumplimiento_descripcion_documento,TEXTO,1000,1,,,texto_largo,ALTA
+13.6,Anexo 13.6,7,"DOCUMENTO QUE AVALA SU CUMPLIMIENTO / ESTRATEGFIA, PROGRAMA Y ACCIÓN QUE ATIENDE",documento_avala_cumplimiento_estrategfia_programa_accion_ati,TEXTO,300,1,,,default,BAJA
+13.6,Anexo 13.6,8,DOCUMENTO QUE AVALA SU CUMPLIMIENTO / OBJETIVO QUE ATIENDE,documento_avala_cumplimiento_objetivo_atiende,TEXTO,300,1,,,default,BAJA
+13.6,Anexo 13.6,9,DOCUMENTO QUE AVALA SU CUMPLIMIENTO / FECHA DE EMISIÓN,documento_avala_cumplimiento_fecha_emision,FECHA,,1,,,fecha,ALTA
+13.6,Anexo 13.6,10,DOCUMENTO QUE AVALA SU CUMPLIMIENTO / FECHA DE ÚLTIMA ACTUALIZACIÓN,documento_avala_cumplimiento_fecha_ultima_actualizacion,FECHA,,1,,,fecha,ALTA
+13.6,Anexo 13.6,11,DOCUMENTO QUE AVALA SU CUMPLIMIENTO / LOGRO ALCANZADO,documento_avala_cumplimiento_logro_alcanzado,TEXTO,300,1,,,default,BAJA
+13.6,Anexo 13.6,12,(B) ESTADO QUE GUARDA,estado_guarda,CATALOGO,,1,PRIORIDAD_ATENCION,NORMAL; SEGUIMIENTO; ATENCIÓN INMEDIATA; CONOCIMIENTO; EVALUACIÓN; DECISIÓN; URGENTE; OTRO,lista_desplegable,ALTA
+13.6,Anexo 13.6,13,DIAGNOSTICO,diagnostico,CATALOGO,,1,DIAGNOSTICO,ATENDIDO; POR ATENDER; EN PROCESO; SIN ATENCIÓN; EN REVISIÓN; MODIFICADO; OTRO (OBSERVACIONES),lista_desplegable,ALTA
+13.6,Anexo 13.6,14,NOMBRE DEL RESPONSABLE DE ATENCIÓN Y SEGUIMIENTO,nombre_responsable_atencion_seguimiento,TEXTO,200,1,,,nombre,ALTA
+13.6,Anexo 13.6,15,PUESTO/ CARGO,puesto_cargo,TEXTO,300,1,,,default,BAJA
+13.6,Anexo 13.6,16,OBSERVACIONES,observaciones,TEXTO,1000,0,,,texto_largo,ALTA
